@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-11-28T19:34:02.295Z",
+  "updated": "2026-11-29T19:57:08.887Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2040,9 +2040,9 @@
               "Jimmie Legs"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
-            "points": 68.14,
-            "projected": 148.98,
-            "win_probability": 0.27
+            "points": 97.54,
+            "projected": 148.71,
+            "win_probability": 0.10999999999999999
           },
           {
             "team_key": "470.l.936120.t.9",
@@ -2052,9 +2052,9 @@
               "anyday"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
-            "points": 78.94,
-            "projected": 147.38,
-            "win_probability": 0.73
+            "points": 98.94,
+            "projected": 151.45,
+            "win_probability": 0.89
           }
         ]
       },
@@ -2074,9 +2074,9 @@
               "John"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
-            "points": 0,
-            "projected": 117.53,
-            "win_probability": 0.62
+            "points": 73.1,
+            "projected": 120.75,
+            "win_probability": 0.8300000000000001
           },
           {
             "team_key": "470.l.936120.t.4",
@@ -2086,9 +2086,9 @@
               "robert"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
-            "points": 22.2,
-            "projected": 117.5,
-            "win_probability": 0.38
+            "points": 46.3,
+            "projected": 117.98,
+            "win_probability": 0.16999999999999993
           }
         ]
       },
@@ -2108,9 +2108,9 @@
               "andrew"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
-            "points": 89,
-            "projected": 149.19,
-            "win_probability": 0.78
+            "points": 105.08,
+            "projected": 148.51,
+            "win_probability": 0.74
           },
           {
             "team_key": "470.l.936120.t.5",
@@ -2120,9 +2120,9 @@
               "Christopher Harris"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
-            "points": 93.22,
-            "projected": 135.27,
-            "win_probability": 0.21999999999999997
+            "points": 115.32,
+            "projected": 135.48,
+            "win_probability": 0.26
           }
         ]
       },
@@ -2142,9 +2142,9 @@
               "Shawn"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
-            "points": 91.4,
-            "projected": 162.54,
-            "win_probability": 0.94
+            "points": 124.22,
+            "projected": 163.01,
+            "win_probability": 0.96
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -2154,9 +2154,9 @@
               "Joe Tardif"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
-            "points": 3.5,
-            "projected": 125.3,
-            "win_probability": 0.06000000000000005
+            "points": 23.14,
+            "projected": 121.09,
+            "win_probability": 0.040000000000000036
           }
         ]
       },
@@ -2176,9 +2176,9 @@
               "Kevin"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
-            "points": 76.56,
-            "projected": 145.16,
-            "win_probability": 0.43999999999999995
+            "points": 94.06,
+            "projected": 145.33,
+            "win_probability": 0.59
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -2188,15 +2188,74 @@
               "Benjamin"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
-            "points": 31.7,
-            "projected": 119.91,
-            "win_probability": 0.56
+            "points": 59.56,
+            "projected": 118.55,
+            "win_probability": 0.41000000000000003
           }
         ]
       }
     ]
   },
   "transactions": [
+    {
+      "id": 352,
+      "type": "add/drop",
+      "status": "successful",
+      "timestamp": 1795977468,
+      "date": "2026-11-29T18:37:48.000Z",
+      "players": [
+        {
+          "name": "Darren Waller",
+          "team": "Car",
+          "pos": "TE",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.10"
+        },
+        {
+          "name": "Michael Mayer",
+          "team": "LV",
+          "pos": "TE",
+          "action": "drop",
+          "from": "470.l.936120.t.10",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 351,
+      "type": "add",
+      "status": "successful",
+      "timestamp": 1795897868,
+      "date": "2026-11-28T20:31:08.000Z",
+      "players": [
+        {
+          "name": "Michael Mayer",
+          "team": "LV",
+          "pos": "TE",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.10"
+        }
+      ]
+    },
+    {
+      "id": 350,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1795897845,
+      "date": "2026-11-28T20:30:45.000Z",
+      "players": [
+        {
+          "name": "Ryan Flournoy",
+          "team": "Dal",
+          "pos": "WR",
+          "action": "drop",
+          "from": "470.l.936120.t.10",
+          "to": "waivers"
+        }
+      ]
+    },
     {
       "id": 349,
       "type": "add/drop",
@@ -9218,14 +9277,14 @@
         "slot": "WR"
       },
       {
-        "name": "Tee Higgins",
-        "team": "Cin",
+        "name": "Christian Watson",
+        "team": "GB",
         "pos": "WR",
         "slot": "WR"
       },
       {
-        "name": "Christian Watson",
-        "team": "GB",
+        "name": "Garrett Wilson",
+        "team": "NYJ",
         "pos": "WR",
         "slot": "WR"
       },
@@ -9242,8 +9301,8 @@
         "slot": "W/R/T"
       },
       {
-        "name": "Garrett Wilson",
-        "team": "NYJ",
+        "name": "Tee Higgins",
+        "team": "Cin",
         "pos": "WR",
         "slot": "BN"
       },
@@ -9438,8 +9497,8 @@
         "slot": "WR"
       },
       {
-        "name": "Brock Bowers",
-        "team": "LV",
+        "name": "Darren Waller",
+        "team": "Car",
         "pos": "TE",
         "slot": "TE"
       },
@@ -9450,9 +9509,9 @@
         "slot": "W/R/T"
       },
       {
-        "name": "Ryan Flournoy",
-        "team": "Dal",
-        "pos": "WR",
+        "name": "Brock Bowers",
+        "team": "LV",
+        "pos": "TE",
         "slot": "BN"
       },
       {
