@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-11-29T23:01:46.699Z",
+  "updated": "2026-11-29T23:09:57.403Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2052,7 +2052,7 @@
               "anyday"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
-            "points": 124.94,
+            "points": 126.94,
             "projected": 151.67,
             "win_probability": 0.98
           }
@@ -2076,7 +2076,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
             "points": 97.7,
             "projected": 117.24,
-            "win_probability": 0.9299999999999999
+            "win_probability": 0.96
           },
           {
             "team_key": "470.l.936120.t.4",
@@ -2086,9 +2086,9 @@
               "robert"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
-            "points": 79.28,
+            "points": 80.68,
             "projected": 117.79,
-            "win_probability": 0.07000000000000006
+            "win_probability": 0.040000000000000036
           }
         ]
       },
@@ -2108,7 +2108,7 @@
               "andrew"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
-            "points": 149.44,
+            "points": 150.34,
             "projected": 148.65,
             "win_probability": 0.95
           },
@@ -2142,9 +2142,9 @@
               "Shawn"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
-            "points": 151.84,
+            "points": 153.84,
             "projected": 162.95,
-            "win_probability": 0.96
+            "win_probability": 0.97
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -2156,7 +2156,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 76.72,
             "projected": 121,
-            "win_probability": 0.040000000000000036
+            "win_probability": 0.030000000000000027
           }
         ]
       },
@@ -2178,7 +2178,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 121.56,
             "projected": 145.34,
-            "win_probability": 0.9299999999999999
+            "win_probability": 0.9199999999999999
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -2190,7 +2190,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 87.54,
             "projected": 118.89,
-            "win_probability": 0.07000000000000006
+            "win_probability": 0.08000000000000007
           }
         ]
       }
