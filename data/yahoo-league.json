@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-07T00:32:15.751Z",
+  "updated": "2026-12-07T01:00:28.518Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2247,7 +2247,7 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 78.2,
-            "projected": 155.62,
+            "projected": 155.63,
             "win_probability": 0.64
           },
           {
@@ -2281,7 +2281,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
             "points": 92.02,
-            "projected": 136.48,
+            "projected": 136.49,
             "win_probability": 0.09999999999999998
           },
           {
