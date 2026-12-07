@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-07T01:36:48.041Z",
+  "updated": "2026-12-07T01:46:13.894Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2314,7 +2314,7 @@
               "Shawn"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
-            "points": 106.34,
+            "points": 107.22,
             "projected": 161.89,
             "win_probability": 0.25
           },
