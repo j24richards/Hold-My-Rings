@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-08T01:18:11.734Z",
+  "updated": "2026-12-08T10:26:58.109Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -8,7 +8,7 @@
     "season": "2026",
     "num_teams": 10,
     "scoring_type": "head",
-    "current_week": 13,
+    "current_week": 14,
     "start_week": 1,
     "end_week": 17,
     "playoff_start_week": 15,
@@ -27,14 +27,14 @@
         "anyday"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
-      "points": 1969.96,
+      "points": 2122.58,
       "rank": 1,
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0,
-      "pct": 0.75,
-      "points_for": 1969.96,
-      "points_against": 1584.9200000000003
+      "pct": 0.769,
+      "points_for": 2122.58,
+      "points_against": 1725.5400000000004
     },
     {
       "team_key": "470.l.936120.t.6",
@@ -44,14 +44,14 @@
         "Shawn"
       ],
       "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
-      "points": 1956.26,
+      "points": 2096.88,
       "rank": 2,
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "pct": 0.75,
-      "points_for": 1956.26,
-      "points_against": 1583.2200000000003
+      "pct": 0.692,
+      "points_for": 2096.88,
+      "points_against": 1735.8400000000001
     },
     {
       "team_key": "470.l.936120.t.3",
@@ -61,31 +61,14 @@
         "andrew"
       ],
       "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
-      "points": 1762.04,
+      "points": 1861.84,
       "rank": 3,
       "wins": 8,
-      "losses": 4,
-      "ties": 0,
-      "pct": 0.667,
-      "points_for": 1762.04,
-      "points_against": 1586.9199999999998
-    },
-    {
-      "team_key": "470.l.936120.t.1",
-      "team_id": 1,
-      "name": "Brown Tuten",
-      "managers": [
-        "Jimmie Legs"
-      ],
-      "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
-      "points": 1705.94,
-      "rank": 4,
-      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "pct": 0.583,
-      "points_for": 1705.94,
-      "points_against": 1712.36
+      "pct": 0.615,
+      "points_for": 1861.84,
+      "points_against": 1695.7199999999998
     },
     {
       "team_key": "470.l.936120.t.7",
@@ -95,14 +78,31 @@
         "Kevin"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
-      "points": 1674.64,
-      "rank": 5,
-      "wins": 7,
+      "points": 1788.8,
+      "rank": 4,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pct": 0.583,
-      "points_for": 1674.64,
-      "points_against": 1490.72
+      "pct": 0.615,
+      "points_for": 1788.8,
+      "points_against": 1593.74
+    },
+    {
+      "team_key": "470.l.936120.t.1",
+      "team_id": 1,
+      "name": "Brown Tuten",
+      "managers": [
+        "Jimmie Legs"
+      ],
+      "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
+      "points": 1837.02,
+      "rank": 5,
+      "wins": 7,
+      "losses": 6,
+      "ties": 0,
+      "pct": 0.538,
+      "points_for": 1837.02,
+      "points_against": 1880.32
     },
     {
       "team_key": "470.l.936120.t.10",
@@ -112,31 +112,14 @@
         "Joe Tardif"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
-      "points": 1634.58,
+      "points": 1733.74,
       "rank": 6,
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pct": 0.5,
-      "points_for": 1634.58,
-      "points_against": 1714.94
-    },
-    {
-      "team_key": "470.l.936120.t.5",
-      "team_id": 5,
-      "name": "Colin for the win",
-      "managers": [
-        "Christopher Harris"
-      ],
-      "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
-      "points": 1532.76,
-      "rank": 7,
-      "wins": 4,
-      "losses": 8,
-      "ties": 0,
-      "pct": 0.333,
-      "points_for": 1532.76,
-      "points_against": 1857.4
+      "pct": 0.462,
+      "points_for": 1733.74,
+      "points_against": 1845.28
     },
     {
       "team_key": "470.l.936120.t.2",
@@ -146,31 +129,31 @@
         "John"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
-      "points": 1325.08,
-      "rank": 8,
-      "wins": 4,
+      "points": 1493.04,
+      "rank": 7,
+      "wins": 5,
       "losses": 8,
       "ties": 0,
-      "pct": 0.333,
-      "points_for": 1325.08,
-      "points_against": 1460.3
+      "pct": 0.385,
+      "points_for": 1493.04,
+      "points_against": 1591.3799999999999
     },
     {
-      "team_key": "470.l.936120.t.4",
-      "team_id": 4,
-      "name": "Any given Sunday",
+      "team_key": "470.l.936120.t.5",
+      "team_id": 5,
+      "name": "Colin for the win",
       "managers": [
-        "robert"
+        "Christopher Harris"
       ],
-      "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
-      "points": 1395.4,
-      "rank": 9,
-      "wins": 3,
+      "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
+      "points": 1635.78,
+      "rank": 8,
+      "wins": 4,
       "losses": 9,
       "ties": 0,
-      "pct": 0.25,
-      "points_for": 1395.4,
-      "points_against": 1697.18
+      "pct": 0.308,
+      "points_for": 1635.78,
+      "points_against": 1971.5600000000002
     },
     {
       "team_key": "470.l.936120.t.8",
@@ -180,14 +163,31 @@
         "Benjamin"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
-      "points": 1387.96,
-      "rank": 10,
-      "wins": 3,
+      "points": 1518.3,
+      "rank": 9,
+      "wins": 4,
       "losses": 9,
       "ties": 0,
-      "pct": 0.25,
-      "points_for": 1387.96,
-      "points_against": 1656.6599999999999
+      "pct": 0.308,
+      "points_for": 1518.3,
+      "points_against": 1755.82
+    },
+    {
+      "team_key": "470.l.936120.t.4",
+      "team_id": 4,
+      "name": "Any given Sunday",
+      "managers": [
+        "robert"
+      ],
+      "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
+      "points": 1504.2,
+      "rank": 10,
+      "wins": 4,
+      "losses": 9,
+      "ties": 0,
+      "pct": 0.308,
+      "points_for": 1504.2,
+      "points_against": 1796.98
     }
   ],
   "scores": {
@@ -2363,6 +2363,178 @@
             "points": 86.16,
             "projected": 117.92,
             "win_probability": 0.010000000000000009
+          }
+        ]
+      }
+    ],
+    "14": [
+      {
+        "week": 14,
+        "status": "midevent",
+        "is_playoffs": false,
+        "is_consolation": false,
+        "is_tied": false,
+        "winner_team_key": null,
+        "teams": [
+          {
+            "team_key": "470.l.936120.t.1",
+            "team_id": 1,
+            "name": "Brown Tuten",
+            "managers": [
+              "Jimmie Legs"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
+            "points": 0,
+            "projected": 123.29,
+            "win_probability": 0.32000000000000006
+          },
+          {
+            "team_key": "470.l.936120.t.3",
+            "team_id": 3,
+            "name": "Saquon deez nutz",
+            "managers": [
+              "andrew"
+            ],
+            "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
+            "points": 0,
+            "projected": 150.12,
+            "win_probability": 0.6799999999999999
+          }
+        ]
+      },
+      {
+        "week": 14,
+        "status": "midevent",
+        "is_playoffs": false,
+        "is_consolation": false,
+        "is_tied": false,
+        "winner_team_key": null,
+        "teams": [
+          {
+            "team_key": "470.l.936120.t.2",
+            "team_id": 2,
+            "name": "Aarons got a Gun",
+            "managers": [
+              "John"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
+            "points": 0,
+            "projected": 109.36,
+            "win_probability": 0.38
+          },
+          {
+            "team_key": "470.l.936120.t.6",
+            "team_id": 6,
+            "name": "Burden of Proof",
+            "managers": [
+              "Shawn"
+            ],
+            "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
+            "points": 0,
+            "projected": 124.46,
+            "win_probability": 0.62
+          }
+        ]
+      },
+      {
+        "week": 14,
+        "status": "midevent",
+        "is_playoffs": false,
+        "is_consolation": false,
+        "is_tied": false,
+        "winner_team_key": null,
+        "teams": [
+          {
+            "team_key": "470.l.936120.t.4",
+            "team_id": 4,
+            "name": "Any given Sunday",
+            "managers": [
+              "robert"
+            ],
+            "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
+            "points": 0,
+            "projected": 120.02,
+            "win_probability": 0.39
+          },
+          {
+            "team_key": "470.l.936120.t.7",
+            "team_id": 7,
+            "name": "Pickens some Rams",
+            "managers": [
+              "Kevin"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
+            "points": 0,
+            "projected": 134.24,
+            "win_probability": 0.61
+          }
+        ]
+      },
+      {
+        "week": 14,
+        "status": "midevent",
+        "is_playoffs": false,
+        "is_consolation": false,
+        "is_tied": false,
+        "winner_team_key": null,
+        "teams": [
+          {
+            "team_key": "470.l.936120.t.5",
+            "team_id": 5,
+            "name": "Colin for the win",
+            "managers": [
+              "Christopher Harris"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
+            "points": 0,
+            "projected": 125.9,
+            "win_probability": 0.5700000000000001
+          },
+          {
+            "team_key": "470.l.936120.t.8",
+            "team_id": 8,
+            "name": "Prestige Worldwide",
+            "managers": [
+              "Benjamin"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
+            "points": 0,
+            "projected": 117.96,
+            "win_probability": 0.42999999999999994
+          }
+        ]
+      },
+      {
+        "week": 14,
+        "status": "midevent",
+        "is_playoffs": false,
+        "is_consolation": false,
+        "is_tied": false,
+        "winner_team_key": null,
+        "teams": [
+          {
+            "team_key": "470.l.936120.t.9",
+            "team_id": 9,
+            "name": "Maye I put it in your Boutte?",
+            "managers": [
+              "anyday"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
+            "points": 0,
+            "projected": 119.81,
+            "win_probability": 0.54
+          },
+          {
+            "team_key": "470.l.936120.t.10",
+            "team_id": 10,
+            "name": "The real sultan",
+            "managers": [
+              "Joe Tardif"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
+            "points": 0,
+            "projected": 115.21,
+            "win_probability": 0.45999999999999996
           }
         ]
       }
