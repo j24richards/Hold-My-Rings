@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-07T04:30:36.245Z",
+  "updated": "2026-12-08T01:18:11.734Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2213,7 +2213,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 131.08,
-            "projected": 133.23,
+            "projected": 133.05,
             "win_probability": 0
           },
           {
@@ -2225,7 +2225,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
             "points": 167.96,
-            "projected": 125.79,
+            "projected": 125.94,
             "win_probability": 1
           }
         ]
@@ -2247,8 +2247,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 94.6,
-            "projected": 155.49,
-            "win_probability": 0.6799999999999999
+            "projected": 155.34,
+            "win_probability": 0.67
           },
           {
             "team_key": "470.l.936120.t.4",
@@ -2259,8 +2259,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
             "points": 108.8,
-            "projected": 118.94,
-            "win_probability": 0.32000000000000006
+            "projected": 119.1,
+            "win_probability": 0.32999999999999996
           }
         ]
       },
@@ -2281,7 +2281,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
             "points": 99.02,
-            "projected": 136.34,
+            "projected": 136.39,
             "win_probability": 0.14
           },
           {
@@ -2293,7 +2293,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 108.86,
-            "projected": 141.01,
+            "projected": 141.11,
             "win_probability": 0.86
           }
         ]
@@ -2315,8 +2315,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
             "points": 119.72,
-            "projected": 161.8,
-            "win_probability": 0.17999999999999994
+            "projected": 161.72,
+            "win_probability": 0.15999999999999992
           },
           {
             "team_key": "470.l.936120.t.9",
@@ -2326,9 +2326,9 @@
               "anyday"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
-            "points": 145.02,
-            "projected": 139.1,
-            "win_probability": 0.8200000000000001
+            "points": 146.72,
+            "projected": 139,
+            "win_probability": 0.8400000000000001
           }
         ]
       },
@@ -2349,7 +2349,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 130.34,
-            "projected": 118.62,
+            "projected": 118.71,
             "win_probability": 0.99
           },
           {
@@ -2361,7 +2361,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 86.16,
-            "projected": 117.86,
+            "projected": 117.92,
             "win_probability": 0.010000000000000009
           }
         ]
@@ -2521,7 +2521,7 @@
       "players": [
         {
           "name": "J.K. Dobbins",
-          "team": "Den",
+          "team": "Jax",
           "pos": "RB",
           "action": "drop",
           "from": "470.l.936120.t.6",
