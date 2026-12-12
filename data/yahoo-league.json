@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-11T14:22:28.887Z",
+  "updated": "2026-12-12T05:09:22.733Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2385,8 +2385,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 0,
-            "projected": 129.37,
-            "win_probability": 0.47
+            "projected": 131.12,
+            "win_probability": 0.49
           },
           {
             "team_key": "470.l.936120.t.3",
@@ -2397,8 +2397,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 4.54,
-            "projected": 148.02,
-            "win_probability": 0.53
+            "projected": 147.6,
+            "win_probability": 0.51
           }
         ]
       },
@@ -2419,8 +2419,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
             "points": 18.7,
-            "projected": 133.18,
-            "win_probability": 0.32000000000000006
+            "projected": 134.64,
+            "win_probability": 0.31000000000000005
           },
           {
             "team_key": "470.l.936120.t.6",
@@ -2431,8 +2431,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
             "points": 0,
-            "projected": 148.7,
-            "win_probability": 0.6799999999999999
+            "projected": 151.02,
+            "win_probability": 0.69
           }
         ]
       },
@@ -2453,8 +2453,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
             "points": 9.8,
-            "projected": 120.16,
-            "win_probability": 0.32999999999999996
+            "projected": 123.54,
+            "win_probability": 0.36
           },
           {
             "team_key": "470.l.936120.t.7",
@@ -2465,8 +2465,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 11,
-            "projected": 136.9,
-            "win_probability": 0.67
+            "projected": 136.86,
+            "win_probability": 0.64
           }
         ]
       },
@@ -2487,8 +2487,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
             "points": 9.7,
-            "projected": 131.42,
-            "win_probability": 0.64
+            "projected": 131.25,
+            "win_probability": 0.69
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -2499,8 +2499,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 0,
-            "projected": 114.48,
-            "win_probability": 0.36
+            "projected": 108.87,
+            "win_probability": 0.31000000000000005
           }
         ]
       },
@@ -2521,7 +2521,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
             "points": 6,
-            "projected": 147,
+            "projected": 147.47,
             "win_probability": 0.66
           },
           {
@@ -2533,7 +2533,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 7.5,
-            "projected": 131.28,
+            "projected": 131.22,
             "win_probability": 0.33999999999999997
           }
         ]
@@ -10594,14 +10594,14 @@
         "slot": "QB"
       },
       {
-        "name": "Chase Brown",
-        "team": "Cin",
+        "name": "RJ Harvey",
+        "team": "Den",
         "pos": "RB",
         "slot": "RB"
       },
       {
-        "name": "RJ Harvey",
-        "team": "Den",
+        "name": "Blake Corum",
+        "team": "LAR",
         "pos": "RB",
         "slot": "RB"
       },
@@ -10630,15 +10630,15 @@
         "slot": "TE"
       },
       {
-        "name": "Blake Corum",
-        "team": "LAR",
-        "pos": "RB",
-        "slot": "W/R/T"
-      },
-      {
         "name": "Stefon Diggs",
         "team": "Was",
         "pos": "WR",
+        "slot": "W/R/T"
+      },
+      {
+        "name": "Chase Brown",
+        "team": "Cin",
+        "pos": "RB",
         "slot": "BN"
       },
       {
