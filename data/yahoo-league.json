@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-14T13:17:31.295Z",
+  "updated": "2026-12-15T09:31:26.805Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -8,7 +8,7 @@
     "season": "2026",
     "num_teams": 10,
     "scoring_type": "head",
-    "current_week": 14,
+    "current_week": 15,
     "start_week": 1,
     "end_week": 17,
     "playoff_start_week": 15,
@@ -27,14 +27,14 @@
         "anyday"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
-      "points": 2122.58,
+      "points": 2283.56,
       "rank": 1,
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0,
-      "pct": 0.769,
-      "points_for": 2122.58,
-      "points_against": 1725.5400000000004
+      "pct": 0.786,
+      "points_for": 2283.56,
+      "points_against": 1833.3400000000004
     },
     {
       "team_key": "470.l.936120.t.6",
@@ -44,31 +44,14 @@
         "Shawn"
       ],
       "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
-      "points": 2096.88,
+      "points": 2188.14,
       "rank": 2,
       "wins": 9,
-      "losses": 4,
-      "ties": 0,
-      "pct": 0.692,
-      "points_for": 2096.88,
-      "points_against": 1735.8400000000001
-    },
-    {
-      "team_key": "470.l.936120.t.3",
-      "team_id": 3,
-      "name": "Saquon deez nutz",
-      "managers": [
-        "andrew"
-      ],
-      "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
-      "points": 1861.84,
-      "rank": 3,
-      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pct": 0.615,
-      "points_for": 1861.84,
-      "points_against": 1695.7199999999998
+      "pct": 0.643,
+      "points_for": 2188.14,
+      "points_against": 1856.92
     },
     {
       "team_key": "470.l.936120.t.7",
@@ -78,14 +61,31 @@
         "Kevin"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
-      "points": 1788.8,
-      "rank": 4,
-      "wins": 8,
+      "points": 1931.12,
+      "rank": 3,
+      "wins": 9,
       "losses": 5,
       "ties": 0,
-      "pct": 0.615,
-      "points_for": 1788.8,
-      "points_against": 1593.74
+      "pct": 0.643,
+      "points_for": 1931.12,
+      "points_against": 1712
+    },
+    {
+      "team_key": "470.l.936120.t.3",
+      "team_id": 3,
+      "name": "Saquon deez nutz",
+      "managers": [
+        "andrew"
+      ],
+      "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
+      "points": 2006.88,
+      "rank": 4,
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pct": 0.571,
+      "points_for": 2006.88,
+      "points_against": 1841.0599999999997
     },
     {
       "team_key": "470.l.936120.t.1",
@@ -95,14 +95,14 @@
         "Jimmie Legs"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
-      "points": 1837.02,
+      "points": 1982.36,
       "rank": 5,
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
-      "pct": 0.538,
-      "points_for": 1837.02,
-      "points_against": 1880.32
+      "pct": 0.571,
+      "points_for": 1982.36,
+      "points_against": 2025.36
     },
     {
       "team_key": "470.l.936120.t.10",
@@ -112,14 +112,14 @@
         "Joe Tardif"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
-      "points": 1733.74,
+      "points": 1841.54,
       "rank": 6,
       "wins": 6,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pct": 0.462,
-      "points_for": 1733.74,
-      "points_against": 1845.28
+      "pct": 0.429,
+      "points_for": 1841.54,
+      "points_against": 2006.26
     },
     {
       "team_key": "470.l.936120.t.2",
@@ -129,14 +129,14 @@
         "John"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
-      "points": 1493.04,
+      "points": 1614.12,
       "rank": 7,
-      "wins": 5,
+      "wins": 6,
       "losses": 8,
       "ties": 0,
-      "pct": 0.385,
-      "points_for": 1493.04,
-      "points_against": 1591.3799999999999
+      "pct": 0.429,
+      "points_for": 1614.12,
+      "points_against": 1682.6399999999999
     },
     {
       "team_key": "470.l.936120.t.5",
@@ -146,14 +146,14 @@
         "Christopher Harris"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
-      "points": 1635.78,
+      "points": 1827.72,
       "rank": 8,
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 0,
-      "pct": 0.308,
-      "points_for": 1635.78,
-      "points_against": 1971.5600000000002
+      "pct": 0.357,
+      "points_for": 1827.72,
+      "points_against": 2081.1400000000003
     },
     {
       "team_key": "470.l.936120.t.8",
@@ -163,14 +163,14 @@
         "Benjamin"
       ],
       "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
-      "points": 1518.3,
+      "points": 1627.88,
       "rank": 9,
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "pct": 0.308,
-      "points_for": 1518.3,
-      "points_against": 1755.82
+      "pct": 0.286,
+      "points_for": 1627.88,
+      "points_against": 1947.76
     },
     {
       "team_key": "470.l.936120.t.4",
@@ -180,14 +180,14 @@
         "robert"
       ],
       "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
-      "points": 1504.2,
+      "points": 1622.46,
       "rank": 10,
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "pct": 0.308,
-      "points_for": 1504.2,
-      "points_against": 1796.98
+      "pct": 0.286,
+      "points_for": 1622.46,
+      "points_against": 1939.3
     }
   ],
   "scores": {
@@ -2370,11 +2370,11 @@
     "14": [
       {
         "week": 14,
-        "status": "midevent",
+        "status": "postevent",
         "is_playoffs": false,
         "is_consolation": false,
         "is_tied": false,
-        "winner_team_key": null,
+        "winner_team_key": "470.l.936120.t.1",
         "teams": [
           {
             "team_key": "470.l.936120.t.1",
@@ -2386,7 +2386,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 145.34,
             "projected": 141.3,
-            "win_probability": 0.37
+            "win_probability": 1
           },
           {
             "team_key": "470.l.936120.t.3",
@@ -2396,19 +2396,19 @@
               "andrew"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
-            "points": 135.64,
-            "projected": 130.72,
-            "win_probability": 0.63
+            "points": 145.04,
+            "projected": 130.87,
+            "win_probability": 0
           }
         ]
       },
       {
         "week": 14,
-        "status": "midevent",
+        "status": "postevent",
         "is_playoffs": false,
         "is_consolation": false,
         "is_tied": false,
-        "winner_team_key": null,
+        "winner_team_key": "470.l.936120.t.2",
         "teams": [
           {
             "team_key": "470.l.936120.t.2",
@@ -2418,9 +2418,9 @@
               "John"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
-            "points": 112.08,
-            "projected": 137.26,
-            "win_probability": 0.99
+            "points": 121.08,
+            "projected": 137.14,
+            "win_probability": 1
           },
           {
             "team_key": "470.l.936120.t.6",
@@ -2430,19 +2430,19 @@
               "Shawn"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
-            "points": 82.06,
-            "projected": 152.35,
-            "win_probability": 0.010000000000000009
+            "points": 91.26,
+            "projected": 152.32,
+            "win_probability": 0
           }
         ]
       },
       {
         "week": 14,
-        "status": "midevent",
+        "status": "postevent",
         "is_playoffs": false,
         "is_consolation": false,
         "is_tied": false,
-        "winner_team_key": null,
+        "winner_team_key": "470.l.936120.t.7",
         "teams": [
           {
             "team_key": "470.l.936120.t.4",
@@ -2472,11 +2472,11 @@
       },
       {
         "week": 14,
-        "status": "midevent",
+        "status": "postevent",
         "is_playoffs": false,
         "is_consolation": false,
         "is_tied": false,
-        "winner_team_key": null,
+        "winner_team_key": "470.l.936120.t.5",
         "teams": [
           {
             "team_key": "470.l.936120.t.5",
@@ -2486,9 +2486,9 @@
               "Christopher Harris"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
-            "points": 187.94,
-            "projected": 134.71,
-            "win_probability": 0.99
+            "points": 191.94,
+            "projected": 134.75,
+            "win_probability": 1
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -2499,18 +2499,18 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 109.58,
-            "projected": 111.23,
-            "win_probability": 0.010000000000000009
+            "projected": 106.21,
+            "win_probability": 0
           }
         ]
       },
       {
         "week": 14,
-        "status": "midevent",
+        "status": "postevent",
         "is_playoffs": false,
         "is_consolation": false,
         "is_tied": false,
-        "winner_team_key": null,
+        "winner_team_key": "470.l.936120.t.9",
         "teams": [
           {
             "team_key": "470.l.936120.t.9",
@@ -2521,8 +2521,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
             "points": 160.98,
-            "projected": 147.62,
-            "win_probability": 0.99
+            "projected": 147.63,
+            "win_probability": 1
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -2532,9 +2532,79 @@
               "Joe Tardif"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
-            "points": 98.6,
-            "projected": 130.76,
-            "win_probability": 0.010000000000000009
+            "points": 107.8,
+            "projected": 130.86,
+            "win_probability": 0
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "week": 15,
+        "status": "midevent",
+        "is_playoffs": true,
+        "is_consolation": false,
+        "is_tied": false,
+        "winner_team_key": null,
+        "teams": [
+          {
+            "team_key": "470.l.936120.t.1",
+            "team_id": 1,
+            "name": "Brown Tuten",
+            "managers": [
+              "Jimmie Legs"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
+            "points": 0,
+            "projected": 144.9,
+            "win_probability": 0.54
+          },
+          {
+            "team_key": "470.l.936120.t.3",
+            "team_id": 3,
+            "name": "Saquon deez nutz",
+            "managers": [
+              "andrew"
+            ],
+            "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
+            "points": 0,
+            "projected": 139.58,
+            "win_probability": 0.45999999999999996
+          }
+        ]
+      },
+      {
+        "week": 15,
+        "status": "midevent",
+        "is_playoffs": true,
+        "is_consolation": false,
+        "is_tied": false,
+        "winner_team_key": null,
+        "teams": [
+          {
+            "team_key": "470.l.936120.t.7",
+            "team_id": 7,
+            "name": "Pickens some Rams",
+            "managers": [
+              "Kevin"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
+            "points": 0,
+            "projected": 141.11,
+            "win_probability": 0.58
+          },
+          {
+            "team_key": "470.l.936120.t.10",
+            "team_id": 10,
+            "name": "The real sultan",
+            "managers": [
+              "Joe Tardif"
+            ],
+            "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
+            "points": 0,
+            "projected": 130.39,
+            "win_probability": 0.42000000000000004
           }
         ]
       }
@@ -10439,6 +10509,110 @@
         "slot": "DEF"
       }
     ],
+    "470.l.936120.t.7": [
+      {
+        "name": "Jordan Love",
+        "team": "GB",
+        "pos": "QB",
+        "slot": "QB"
+      },
+      {
+        "name": "Jonah Coleman",
+        "team": "Den",
+        "pos": "RB",
+        "slot": "RB"
+      },
+      {
+        "name": "Jacory Croskey-Merritt",
+        "team": "Was",
+        "pos": "RB",
+        "slot": "RB"
+      },
+      {
+        "name": "Amon-Ra St. Brown",
+        "team": "Det",
+        "pos": "WR",
+        "slot": "WR"
+      },
+      {
+        "name": "Matthew Golden",
+        "team": "GB",
+        "pos": "WR",
+        "slot": "WR"
+      },
+      {
+        "name": "George Pickens",
+        "team": "Dal",
+        "pos": "WR",
+        "slot": "WR"
+      },
+      {
+        "name": "Tyler Warren",
+        "team": "Ind",
+        "pos": "TE",
+        "slot": "TE"
+      },
+      {
+        "name": "Omarion Hampton",
+        "team": "LAC",
+        "pos": "RB",
+        "slot": "W/R/T"
+      },
+      {
+        "name": "Patrick Mahomes",
+        "team": "KC",
+        "pos": "QB",
+        "slot": "BN"
+      },
+      {
+        "name": "Denzel Boston",
+        "team": "Cle",
+        "pos": "WR",
+        "slot": "BN"
+      },
+      {
+        "name": "Pat Bryant",
+        "team": "Den",
+        "pos": "WR",
+        "slot": "BN"
+      },
+      {
+        "name": "Kyren Williams",
+        "team": "LAR",
+        "pos": "RB",
+        "slot": "BN"
+      },
+      {
+        "name": "Justice Hill",
+        "team": "Bal",
+        "pos": "RB",
+        "slot": "BN"
+      },
+      {
+        "name": "Josh Cameron",
+        "team": "Jax",
+        "pos": "WR",
+        "slot": "BN"
+      },
+      {
+        "name": "Colston Loveland",
+        "team": "Chi",
+        "pos": "TE",
+        "slot": "IR"
+      },
+      {
+        "name": "Ka'imi Fairbairn",
+        "team": "Hou",
+        "pos": "K",
+        "slot": "K"
+      },
+      {
+        "name": "Vikings",
+        "team": "Min",
+        "pos": "DEF",
+        "slot": "DEF"
+      }
+    ],
     "470.l.936120.t.3": [
       {
         "name": "Kirk Cousins",
@@ -10545,110 +10719,6 @@
       {
         "name": "Texans",
         "team": "Hou",
-        "pos": "DEF",
-        "slot": "DEF"
-      }
-    ],
-    "470.l.936120.t.7": [
-      {
-        "name": "Patrick Mahomes",
-        "team": "KC",
-        "pos": "QB",
-        "slot": "QB"
-      },
-      {
-        "name": "Jonah Coleman",
-        "team": "Den",
-        "pos": "RB",
-        "slot": "RB"
-      },
-      {
-        "name": "Omarion Hampton",
-        "team": "LAC",
-        "pos": "RB",
-        "slot": "RB"
-      },
-      {
-        "name": "Amon-Ra St. Brown",
-        "team": "Det",
-        "pos": "WR",
-        "slot": "WR"
-      },
-      {
-        "name": "Matthew Golden",
-        "team": "GB",
-        "pos": "WR",
-        "slot": "WR"
-      },
-      {
-        "name": "Denzel Boston",
-        "team": "Cle",
-        "pos": "WR",
-        "slot": "WR"
-      },
-      {
-        "name": "Tyler Warren",
-        "team": "Ind",
-        "pos": "TE",
-        "slot": "TE"
-      },
-      {
-        "name": "Jacory Croskey-Merritt",
-        "team": "Was",
-        "pos": "RB",
-        "slot": "W/R/T"
-      },
-      {
-        "name": "Pat Bryant",
-        "team": "Den",
-        "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Jordan Love",
-        "team": "GB",
-        "pos": "QB",
-        "slot": "BN"
-      },
-      {
-        "name": "George Pickens",
-        "team": "Dal",
-        "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Kyren Williams",
-        "team": "LAR",
-        "pos": "RB",
-        "slot": "BN"
-      },
-      {
-        "name": "Justice Hill",
-        "team": "Bal",
-        "pos": "RB",
-        "slot": "BN"
-      },
-      {
-        "name": "Josh Cameron",
-        "team": "Jax",
-        "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Colston Loveland",
-        "team": "Chi",
-        "pos": "TE",
-        "slot": "IR"
-      },
-      {
-        "name": "Ka'imi Fairbairn",
-        "team": "Hou",
-        "pos": "K",
-        "slot": "K"
-      },
-      {
-        "name": "Vikings",
-        "team": "Min",
         "pos": "DEF",
         "slot": "DEF"
       }
