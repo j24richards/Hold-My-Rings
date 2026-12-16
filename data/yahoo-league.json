@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-15T19:02:14.726Z",
+  "updated": "2026-12-16T03:58:50.047Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2557,8 +2557,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 0,
-            "projected": 143.29,
-            "win_probability": 0.44999999999999996
+            "projected": 144.77,
+            "win_probability": 0.43999999999999995
           },
           {
             "team_key": "470.l.936120.t.3",
@@ -2569,8 +2569,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 0,
-            "projected": 151.18,
-            "win_probability": 0.55
+            "projected": 153.25,
+            "win_probability": 0.56
           }
         ]
       },
@@ -2591,7 +2591,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 0,
-            "projected": 140.91,
+            "projected": 140.77,
             "win_probability": 0.67
           },
           {
@@ -2603,7 +2603,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 0,
-            "projected": 118.48,
+            "projected": 117.52,
             "win_probability": 0.32999999999999996
           }
         ]
@@ -2611,6 +2611,40 @@
     ]
   },
   "transactions": [
+    {
+      "id": 396,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1797365249,
+      "date": "2026-12-15T20:07:29.000Z",
+      "players": [
+        {
+          "name": "Raiders",
+          "team": "LV",
+          "pos": "DEF",
+          "action": "drop",
+          "from": "470.l.936120.t.1",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 395,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1797342095,
+      "date": "2026-12-15T13:41:35.000Z",
+      "players": [
+        {
+          "name": "Treylon Burks",
+          "team": "Was",
+          "pos": "WR",
+          "action": "drop",
+          "from": "470.l.936120.t.10",
+          "to": "waivers"
+        }
+      ]
+    },
     {
       "id": 394,
       "type": "add/drop",
@@ -10345,21 +10379,21 @@
         "slot": "TE"
       },
       {
+        "name": "Javonte Williams",
+        "team": "Dal",
+        "pos": "RB",
+        "slot": "W/R/T"
+      },
+      {
         "name": "Travis Etienne Jr.",
         "team": "NO",
         "pos": "RB",
-        "slot": "W/R/T"
+        "slot": "BN"
       },
       {
         "name": "Makai Lemon",
         "team": "Phi",
         "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Javonte Williams",
-        "team": "Dal",
-        "pos": "RB",
         "slot": "BN"
       },
       {
@@ -10393,14 +10427,14 @@
         "slot": "K"
       },
       {
-        "name": "Bears",
-        "team": "Chi",
+        "name": "Jets",
+        "team": "NYJ",
         "pos": "DEF",
         "slot": "DEF"
       },
       {
-        "name": "Jets",
-        "team": "NYJ",
+        "name": "Bears",
+        "team": "Chi",
         "pos": "DEF",
         "slot": "BN"
       }
@@ -10431,20 +10465,20 @@
         "slot": "WR"
       },
       {
-        "name": "DeVonta Smith",
-        "team": "Phi",
-        "pos": "WR",
-        "slot": "WR"
-      },
-      {
         "name": "Ladd McConkey",
         "team": "LAC",
         "pos": "WR",
         "slot": "WR"
       },
       {
-        "name": "Pat Freiermuth",
-        "team": "Pit",
+        "name": "CeeDee Lamb",
+        "team": "Dal",
+        "pos": "WR",
+        "slot": "WR"
+      },
+      {
+        "name": "Trey McBride",
+        "team": "Ari",
         "pos": "TE",
         "slot": "TE"
       },
@@ -10455,8 +10489,14 @@
         "slot": "W/R/T"
       },
       {
-        "name": "Trey McBride",
-        "team": "Ari",
+        "name": "DeVonta Smith",
+        "team": "Phi",
+        "pos": "WR",
+        "slot": "BN"
+      },
+      {
+        "name": "Pat Freiermuth",
+        "team": "Pit",
         "pos": "TE",
         "slot": "BN"
       },
@@ -10464,12 +10504,6 @@
         "name": "Zach Charbonnet",
         "team": "Sea",
         "pos": "RB",
-        "slot": "BN"
-      },
-      {
-        "name": "CeeDee Lamb",
-        "team": "Dal",
-        "pos": "WR",
         "slot": "BN"
       },
       {
@@ -10553,10 +10587,16 @@
         "slot": "TE"
       },
       {
+        "name": "Pat Bryant",
+        "team": "Den",
+        "pos": "WR",
+        "slot": "W/R/T"
+      },
+      {
         "name": "Omarion Hampton",
         "team": "LAC",
         "pos": "RB",
-        "slot": "W/R/T"
+        "slot": "BN"
       },
       {
         "name": "Patrick Mahomes",
@@ -10567,12 +10607,6 @@
       {
         "name": "Denzel Boston",
         "team": "Cle",
-        "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Pat Bryant",
-        "team": "Den",
         "pos": "WR",
         "slot": "BN"
       },
@@ -10615,20 +10649,20 @@
     ],
     "470.l.936120.t.3": [
       {
-        "name": "Kirk Cousins",
-        "team": "Min",
+        "name": "Cam Ward",
+        "team": "Ten",
         "pos": "QB",
         "slot": "QB"
       },
       {
-        "name": "Jaylen Warren",
-        "team": "Pit",
+        "name": "Josh Jacobs",
+        "team": "GB",
         "pos": "RB",
         "slot": "RB"
       },
       {
-        "name": "Josh Jacobs",
-        "team": "GB",
+        "name": "Jahmyr Gibbs",
+        "team": "Det",
         "pos": "RB",
         "slot": "RB"
       },
@@ -10645,8 +10679,8 @@
         "slot": "WR"
       },
       {
-        "name": "Omar Cooper Jr.",
-        "team": "NYJ",
+        "name": "Caleb Douglas",
+        "team": "Mia",
         "pos": "WR",
         "slot": "WR"
       },
@@ -10657,15 +10691,21 @@
         "slot": "TE"
       },
       {
-        "name": "Caleb Douglas",
-        "team": "Mia",
-        "pos": "WR",
+        "name": "Jaylen Warren",
+        "team": "Pit",
+        "pos": "RB",
         "slot": "W/R/T"
       },
       {
-        "name": "Jahmyr Gibbs",
-        "team": "Det",
-        "pos": "RB",
+        "name": "Omar Cooper Jr.",
+        "team": "NYJ",
+        "pos": "WR",
+        "slot": "BN"
+      },
+      {
+        "name": "Kirk Cousins",
+        "team": "Min",
+        "pos": "QB",
         "slot": "BN"
       },
       {
@@ -10690,12 +10730,6 @@
         "name": "Brandon Aiyuk",
         "team": "Was",
         "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Cam Ward",
-        "team": "Ten",
-        "pos": "QB",
         "slot": "BN"
       },
       {
@@ -10737,8 +10771,8 @@
         "slot": "RB"
       },
       {
-        "name": "Kyle Monangai",
-        "team": "Chi",
+        "name": "Chase Brown",
+        "team": "Cin",
         "pos": "RB",
         "slot": "RB"
       },
@@ -10755,8 +10789,8 @@
         "slot": "WR"
       },
       {
-        "name": "Garrett Wilson",
-        "team": "NYJ",
+        "name": "Christian Watson",
+        "team": "GB",
         "pos": "WR",
         "slot": "WR"
       },
@@ -10767,10 +10801,16 @@
         "slot": "TE"
       },
       {
-        "name": "Christian Watson",
-        "team": "GB",
+        "name": "Garrett Wilson",
+        "team": "NYJ",
         "pos": "WR",
         "slot": "W/R/T"
+      },
+      {
+        "name": "Kyle Monangai",
+        "team": "Chi",
+        "pos": "RB",
+        "slot": "BN"
       },
       {
         "name": "Stefon Diggs",
@@ -10781,12 +10821,6 @@
       {
         "name": "RJ Harvey",
         "team": "Den",
-        "pos": "RB",
-        "slot": "BN"
-      },
-      {
-        "name": "Chase Brown",
-        "team": "Cin",
         "pos": "RB",
         "slot": "BN"
       },
@@ -10813,12 +10847,6 @@
         "team": "NYG",
         "pos": "K",
         "slot": "K"
-      },
-      {
-        "name": "Raiders",
-        "team": "LV",
-        "pos": "DEF",
-        "slot": "DEF"
       }
     ],
     "470.l.936120.t.10": [
@@ -10835,8 +10863,8 @@
         "slot": "RB"
       },
       {
-        "name": "Rhamondre Stevenson",
-        "team": "NE",
+        "name": "Jeremiyah Love",
+        "team": "Ari",
         "pos": "RB",
         "slot": "RB"
       },
@@ -10853,8 +10881,8 @@
         "slot": "WR"
       },
       {
-        "name": "Marvin Harrison Jr.",
-        "team": "Hou",
+        "name": "Deebo Samuel Sr.",
+        "team": "SF",
         "pos": "WR",
         "slot": "WR"
       },
@@ -10871,9 +10899,15 @@
         "slot": "W/R/T"
       },
       {
-        "name": "Treylon Burks",
-        "team": "Was",
+        "name": "Marvin Harrison Jr.",
+        "team": "Hou",
         "pos": "WR",
+        "slot": "BN"
+      },
+      {
+        "name": "Rhamondre Stevenson",
+        "team": "NE",
+        "pos": "RB",
         "slot": "BN"
       },
       {
@@ -10889,12 +10923,6 @@
         "slot": "BN"
       },
       {
-        "name": "Deebo Samuel Sr.",
-        "team": "SF",
-        "pos": "WR",
-        "slot": "BN"
-      },
-      {
         "name": "Jonathon Brooks",
         "team": "Car",
         "pos": "RB",
@@ -10904,12 +10932,6 @@
         "name": "Puka Nacua",
         "team": "LAR",
         "pos": "WR",
-        "slot": "IR"
-      },
-      {
-        "name": "Jeremiyah Love",
-        "team": "Ari",
-        "pos": "RB",
         "slot": "IR"
       },
       {
