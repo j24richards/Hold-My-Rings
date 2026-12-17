@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-16T20:48:02.103Z",
+  "updated": "2026-12-17T17:40:00.881Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2557,8 +2557,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 0,
-            "projected": 154.53,
-            "win_probability": 0.51
+            "projected": 146,
+            "win_probability": 0.44999999999999996
           },
           {
             "team_key": "470.l.936120.t.3",
@@ -2569,8 +2569,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 0,
-            "projected": 153.7,
-            "win_probability": 0.49
+            "projected": 153.75,
+            "win_probability": 0.55
           }
         ]
       },
@@ -2591,8 +2591,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 0,
-            "projected": 141.32,
-            "win_probability": 0.72
+            "projected": 141.83,
+            "win_probability": 0.64
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -2603,14 +2603,48 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 0,
-            "projected": 110.6,
-            "win_probability": 0.28
+            "projected": 123.19,
+            "win_probability": 0.36
           }
         ]
       }
     ]
   },
   "transactions": [
+    {
+      "id": 407,
+      "type": "add",
+      "status": "successful",
+      "timestamp": 1797505429,
+      "date": "2026-12-17T11:03:49.000Z",
+      "players": [
+        {
+          "name": "Giants",
+          "team": "NYG",
+          "pos": "DEF",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.6"
+        }
+      ]
+    },
+    {
+      "id": 406,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1797505402,
+      "date": "2026-12-17T11:03:22.000Z",
+      "players": [
+        {
+          "name": "Bills",
+          "team": "Buf",
+          "pos": "DEF",
+          "action": "drop",
+          "from": "470.l.936120.t.6",
+          "to": "waivers"
+        }
+      ]
+    },
     {
       "id": 405,
       "type": "add",
@@ -10648,14 +10682,14 @@
         "slot": "QB"
       },
       {
-        "name": "Bucky Irving",
-        "team": "TB",
+        "name": "Kenneth Walker III",
+        "team": "KC",
         "pos": "RB",
         "slot": "RB"
       },
       {
-        "name": "Kenneth Walker III",
-        "team": "KC",
+        "name": "Zach Charbonnet",
+        "team": "Sea",
         "pos": "RB",
         "slot": "RB"
       },
@@ -10690,15 +10724,15 @@
         "slot": "W/R/T"
       },
       {
-        "name": "DeVonta Smith",
-        "team": "Phi",
-        "pos": "WR",
+        "name": "Bucky Irving",
+        "team": "TB",
+        "pos": "RB",
         "slot": "BN"
       },
       {
-        "name": "Zach Charbonnet",
-        "team": "Sea",
-        "pos": "RB",
+        "name": "DeVonta Smith",
+        "team": "Phi",
+        "pos": "WR",
         "slot": "BN"
       },
       {
@@ -10738,8 +10772,8 @@
         "slot": "K"
       },
       {
-        "name": "Bills",
-        "team": "Buf",
+        "name": "Giants",
+        "team": "NYG",
         "pos": "DEF",
         "slot": "DEF"
       }
@@ -11064,8 +11098,8 @@
     ],
     "470.l.936120.t.10": [
       {
-        "name": "Trevor Lawrence",
-        "team": "Jax",
+        "name": "Bryce Young",
+        "team": "Car",
         "pos": "QB",
         "slot": "QB"
       },
@@ -11112,6 +11146,12 @@
         "slot": "W/R/T"
       },
       {
+        "name": "Trevor Lawrence",
+        "team": "Jax",
+        "pos": "QB",
+        "slot": "BN"
+      },
+      {
         "name": "Marvin Harrison Jr.",
         "team": "Hou",
         "pos": "WR",
@@ -11142,12 +11182,6 @@
         "slot": "BN"
       },
       {
-        "name": "Bryce Young",
-        "team": "Car",
-        "pos": "QB",
-        "slot": "BN"
-      },
-      {
         "name": "Puka Nacua",
         "team": "LAR",
         "pos": "WR",
@@ -11163,7 +11197,7 @@
         "name": "Packers",
         "team": "GB",
         "pos": "DEF",
-        "slot": "BN"
+        "slot": "DEF"
       }
     ],
     "470.l.936120.t.2": [
