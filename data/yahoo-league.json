@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-18T05:00:51.365Z",
+  "updated": "2026-12-18T17:25:03.779Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2557,7 +2557,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 0,
-            "projected": 151.02,
+            "projected": 151.01,
             "win_probability": 0.48
           },
           {
@@ -2569,7 +2569,7 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 13.8,
-            "projected": 154.19,
+            "projected": 154.77,
             "win_probability": 0.52
           }
         ]
@@ -2591,7 +2591,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 0,
-            "projected": 142,
+            "projected": 142.52,
             "win_probability": 0.66
           },
           {
@@ -2603,7 +2603,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 25.1,
-            "projected": 123.28,
+            "projected": 123.21,
             "win_probability": 0.33999999999999997
           }
         ]
@@ -2611,6 +2611,40 @@
     ]
   },
   "transactions": [
+    {
+      "id": 409,
+      "type": "add",
+      "status": "successful",
+      "timestamp": 1797532137,
+      "date": "2026-12-17T18:28:57.000Z",
+      "players": [
+        {
+          "name": "Jason Sanders",
+          "team": "NYJ",
+          "pos": "K",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.1"
+        }
+      ]
+    },
+    {
+      "id": 408,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1797532067,
+      "date": "2026-12-17T18:27:47.000Z",
+      "players": [
+        {
+          "name": "Dominic Zvada",
+          "team": "NYG",
+          "pos": "K",
+          "action": "drop",
+          "from": "470.l.936120.t.1",
+          "to": "waivers"
+        }
+      ]
+    },
     {
       "id": 407,
       "type": "add",
@@ -11036,10 +11070,16 @@
         "slot": "TE"
       },
       {
+        "name": "RJ Harvey",
+        "team": "Den",
+        "pos": "RB",
+        "slot": "W/R/T"
+      },
+      {
         "name": "Garrett Wilson",
         "team": "NYJ",
         "pos": "WR",
-        "slot": "W/R/T"
+        "slot": "BN"
       },
       {
         "name": "Kyle Monangai",
@@ -11051,12 +11091,6 @@
         "name": "Stefon Diggs",
         "team": "Was",
         "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "RJ Harvey",
-        "team": "Den",
-        "pos": "RB",
         "slot": "BN"
       },
       {
@@ -11084,8 +11118,8 @@
         "slot": "IR"
       },
       {
-        "name": "Dominic Zvada",
-        "team": "NYG",
+        "name": "Jason Sanders",
+        "team": "NYJ",
         "pos": "K",
         "slot": "K"
       },
