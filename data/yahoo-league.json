@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-18T17:25:03.779Z",
+  "updated": "2026-12-19T16:32:58.835Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2557,8 +2557,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 0,
-            "projected": 151.01,
-            "win_probability": 0.48
+            "projected": 153.12,
+            "win_probability": 0.5
           },
           {
             "team_key": "470.l.936120.t.3",
@@ -2569,8 +2569,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 13.8,
-            "projected": 154.77,
-            "win_probability": 0.52
+            "projected": 153.82,
+            "win_probability": 0.5
           }
         ]
       },
@@ -2591,8 +2591,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 0,
-            "projected": 142.52,
-            "win_probability": 0.66
+            "projected": 143.77,
+            "win_probability": 0.67
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -2603,14 +2603,73 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 25.1,
-            "projected": 123.21,
-            "win_probability": 0.33999999999999997
+            "projected": 123.53,
+            "win_probability": 0.32999999999999996
           }
         ]
       }
     ]
   },
   "transactions": [
+    {
+      "id": 412,
+      "type": "add/drop",
+      "status": "successful",
+      "timestamp": 1797693683,
+      "date": "2026-12-19T15:21:23.000Z",
+      "players": [
+        {
+          "name": "Browns",
+          "team": "Cle",
+          "pos": "DEF",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.3"
+        },
+        {
+          "name": "Texans",
+          "team": "Hou",
+          "pos": "DEF",
+          "action": "drop",
+          "from": "470.l.936120.t.3",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 411,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1797693630,
+      "date": "2026-12-19T15:20:30.000Z",
+      "players": [
+        {
+          "name": "Kirk Cousins",
+          "team": "Min",
+          "pos": "QB",
+          "action": "drop",
+          "from": "470.l.936120.t.3",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 410,
+      "type": "add",
+      "status": "successful",
+      "timestamp": 1797624852,
+      "date": "2026-12-18T20:14:12.000Z",
+      "players": [
+        {
+          "name": "Tre Tucker",
+          "team": "LV",
+          "pos": "WR",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.10"
+        }
+      ]
+    },
     {
       "id": 409,
       "type": "add",
@@ -10960,32 +11019,26 @@
         "slot": "TE"
       },
       {
-        "name": "Jaylen Warren",
-        "team": "Pit",
+        "name": "D'Andre Swift",
+        "team": "Chi",
         "pos": "RB",
         "slot": "W/R/T"
       },
       {
-        "name": "Omar Cooper Jr.",
-        "team": "NYJ",
+        "name": "DK Metcalf",
+        "team": "Pit",
         "pos": "WR",
         "slot": "BN"
       },
       {
-        "name": "Kirk Cousins",
-        "team": "Min",
-        "pos": "QB",
-        "slot": "BN"
-      },
-      {
-        "name": "D'Andre Swift",
-        "team": "Chi",
+        "name": "Jaylen Warren",
+        "team": "Pit",
         "pos": "RB",
         "slot": "BN"
       },
       {
-        "name": "DK Metcalf",
-        "team": "Pit",
+        "name": "Omar Cooper Jr.",
+        "team": "NYJ",
         "pos": "WR",
         "slot": "BN"
       },
@@ -11005,7 +11058,7 @@
         "name": "Antonio Williams",
         "team": "Was",
         "pos": "WR",
-        "slot": "IR"
+        "slot": "BN"
       },
       {
         "name": "Lamar Jackson",
@@ -11020,8 +11073,8 @@
         "slot": "K"
       },
       {
-        "name": "Texans",
-        "team": "Hou",
+        "name": "Browns",
+        "team": "Cle",
         "pos": "DEF",
         "slot": "DEF"
       }
@@ -11198,12 +11251,6 @@
         "slot": "BN"
       },
       {
-        "name": "Quinshon Judkins",
-        "team": "Cle",
-        "pos": "RB",
-        "slot": "BN"
-      },
-      {
         "name": "Samaje Perine",
         "team": "Cin",
         "pos": "RB",
@@ -11214,6 +11261,18 @@
         "team": "Car",
         "pos": "RB",
         "slot": "BN"
+      },
+      {
+        "name": "Tre Tucker",
+        "team": "LV",
+        "pos": "WR",
+        "slot": "BN"
+      },
+      {
+        "name": "Quinshon Judkins",
+        "team": "Cle",
+        "pos": "RB",
+        "slot": "IR"
       },
       {
         "name": "Puka Nacua",
