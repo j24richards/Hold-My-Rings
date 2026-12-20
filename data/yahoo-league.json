@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-19T16:32:58.835Z",
+  "updated": "2026-12-20T16:51:35.159Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2556,9 +2556,9 @@
               "Jimmie Legs"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
-            "points": 0,
-            "projected": 153.12,
-            "win_probability": 0.5
+            "points": 40.54,
+            "projected": 153.19,
+            "win_probability": 0.61
           },
           {
             "team_key": "470.l.936120.t.3",
@@ -2568,9 +2568,9 @@
               "andrew"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
-            "points": 13.8,
-            "projected": 153.82,
-            "win_probability": 0.5
+            "points": 47.8,
+            "projected": 154.87,
+            "win_probability": 0.39
           }
         ]
       },
@@ -2591,8 +2591,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 0,
-            "projected": 143.77,
-            "win_probability": 0.67
+            "projected": 144.83,
+            "win_probability": 0.4
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -2602,15 +2602,40 @@
               "Joe Tardif"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
-            "points": 25.1,
-            "projected": 123.53,
-            "win_probability": 0.32999999999999996
+            "points": 69.4,
+            "projected": 137.03,
+            "win_probability": 0.6
           }
         ]
       }
     ]
   },
   "transactions": [
+    {
+      "id": 413,
+      "type": "add/drop",
+      "status": "successful",
+      "timestamp": 1797779496,
+      "date": "2026-12-20T15:11:36.000Z",
+      "players": [
+        {
+          "name": "Denzel Boston",
+          "team": "Cle",
+          "pos": "WR",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.10"
+        },
+        {
+          "name": "Tre Tucker",
+          "team": "LV",
+          "pos": "WR",
+          "action": "drop",
+          "from": "470.l.936120.t.10",
+          "to": "waivers"
+        }
+      ]
+    },
     {
       "id": 412,
       "type": "add/drop",
@@ -11197,8 +11222,8 @@
         "slot": "RB"
       },
       {
-        "name": "Jeremiyah Love",
-        "team": "Ari",
+        "name": "Rhamondre Stevenson",
+        "team": "NE",
         "pos": "RB",
         "slot": "RB"
       },
@@ -11233,6 +11258,12 @@
         "slot": "W/R/T"
       },
       {
+        "name": "Jeremiyah Love",
+        "team": "Ari",
+        "pos": "RB",
+        "slot": "BN"
+      },
+      {
         "name": "Trevor Lawrence",
         "team": "Jax",
         "pos": "QB",
@@ -11242,12 +11273,6 @@
         "name": "Marvin Harrison Jr.",
         "team": "Hou",
         "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Rhamondre Stevenson",
-        "team": "NE",
-        "pos": "RB",
         "slot": "BN"
       },
       {
@@ -11263,8 +11288,8 @@
         "slot": "BN"
       },
       {
-        "name": "Tre Tucker",
-        "team": "LV",
+        "name": "Denzel Boston",
+        "team": "Cle",
         "pos": "WR",
         "slot": "BN"
       },
