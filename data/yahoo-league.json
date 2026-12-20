@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-20T19:23:29.522Z",
+  "updated": "2026-12-20T19:31:31.079Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2556,9 +2556,9 @@
               "Jimmie Legs"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
-            "points": 67.04,
+            "points": 73.44,
             "projected": 153.98,
-            "win_probability": 0.53
+            "win_probability": 0.54
           },
           {
             "team_key": "470.l.936120.t.3",
@@ -2568,9 +2568,9 @@
               "andrew"
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
-            "points": 93.52,
+            "points": 98.32,
             "projected": 155.43,
-            "win_probability": 0.47
+            "win_probability": 0.45999999999999996
           }
         ]
       },
@@ -2590,9 +2590,9 @@
               "Kevin"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
-            "points": 36.52,
+            "points": 36.42,
             "projected": 145.2,
-            "win_probability": 0.26
+            "win_probability": 0.25
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -2602,9 +2602,9 @@
               "Joe Tardif"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
-            "points": 96.42,
+            "points": 97.42,
             "projected": 137.52,
-            "win_probability": 0.74
+            "win_probability": 0.75
           }
         ]
       }
