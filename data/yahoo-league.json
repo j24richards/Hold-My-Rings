@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-21T05:00:25.338Z",
+  "updated": "2026-12-21T20:49:51.999Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2557,7 +2557,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 147.64,
-            "projected": 155.35,
+            "projected": 155.51,
             "win_probability": 0.9199999999999999
           },
           {
@@ -2591,7 +2591,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 124.6,
-            "projected": 125.94,
+            "projected": 144.99,
             "win_probability": 0.01
           },
           {
@@ -2603,7 +2603,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 158.9,
-            "projected": 138.26,
+            "projected": 137.45,
             "win_probability": 0.99
           }
         ]
@@ -11362,10 +11362,16 @@
         "slot": "TE"
       },
       {
+        "name": "Tyler Allgeier",
+        "team": "Ari",
+        "pos": "RB",
+        "slot": "W/R/T"
+      },
+      {
         "name": "Mack Hollins",
         "team": "NE",
         "pos": "WR",
-        "slot": "W/R/T"
+        "slot": "BN"
       },
       {
         "name": "Kyle Pitts Sr.",
@@ -11377,12 +11383,6 @@
         "name": "Jakobi Meyers",
         "team": "Jax",
         "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Tyler Allgeier",
-        "team": "Ari",
-        "pos": "RB",
         "slot": "BN"
       },
       {
