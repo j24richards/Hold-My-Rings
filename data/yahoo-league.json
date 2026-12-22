@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-22T16:16:28.892Z",
+  "updated": "2026-12-22T18:46:53.139Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2627,8 +2627,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 0,
-            "projected": 132.45,
-            "win_probability": 0.44999999999999996
+            "projected": 134.97,
+            "win_probability": 0.48
           },
           {
             "team_key": "470.l.936120.t.6",
@@ -2639,8 +2639,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
             "points": 0,
-            "projected": 139.1,
-            "win_probability": 0.55
+            "projected": 137.7,
+            "win_probability": 0.52
           }
         ]
       },
@@ -2661,8 +2661,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
             "points": 0,
-            "projected": 137.08,
-            "win_probability": 0.72
+            "projected": 137.49,
+            "win_probability": 0.76
           },
           {
             "team_key": "470.l.936120.t.4",
@@ -2673,8 +2673,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
             "points": 0,
-            "projected": 108.69,
-            "win_probability": 0.28
+            "projected": 104.68,
+            "win_probability": 0.24
           }
         ]
       },
@@ -2695,7 +2695,7 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 0,
-            "projected": 143.48,
+            "projected": 142.93,
             "win_probability": 0.5
           },
           {
@@ -2707,7 +2707,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 0,
-            "projected": 143.61,
+            "projected": 143.14,
             "win_probability": 0.5
           }
         ]
@@ -2729,8 +2729,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
             "points": 0,
-            "projected": 131.96,
-            "win_probability": 0.7
+            "projected": 130.44,
+            "win_probability": 0.71
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -2741,8 +2741,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 0,
-            "projected": 107.99,
-            "win_probability": 0.30000000000000004
+            "projected": 105.68,
+            "win_probability": 0.29000000000000004
           }
         ]
       },
@@ -2763,7 +2763,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
             "points": 0,
-            "projected": 145.25,
+            "projected": 145.86,
             "win_probability": 0.64
           },
           {
@@ -2775,7 +2775,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 0,
-            "projected": 126.36,
+            "projected": 126.14,
             "win_probability": 0.36
           }
         ]
@@ -11331,10 +11331,16 @@
         "slot": "TE"
       },
       {
+        "name": "Bhayshul Tuten",
+        "team": "Jax",
+        "pos": "RB",
+        "slot": "W/R/T"
+      },
+      {
         "name": "RJ Harvey",
         "team": "Den",
         "pos": "RB",
-        "slot": "W/R/T"
+        "slot": "BN"
       },
       {
         "name": "Garrett Wilson",
@@ -11363,12 +11369,6 @@
       {
         "name": "Jordan Mason",
         "team": "Min",
-        "pos": "RB",
-        "slot": "BN"
-      },
-      {
-        "name": "Bhayshul Tuten",
-        "team": "Jax",
         "pos": "RB",
         "slot": "BN"
       },
