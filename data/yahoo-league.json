@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-22T18:46:53.139Z",
+  "updated": "2026-12-23T18:40:46.756Z",
   "league": {
     "id": "936120",
     "key": "nfl.l.936120",
@@ -2627,8 +2627,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 0,
-            "projected": 134.97,
-            "win_probability": 0.48
+            "projected": 142.86,
+            "win_probability": 0.43999999999999995
           },
           {
             "team_key": "470.l.936120.t.6",
@@ -2639,8 +2639,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
             "points": 0,
-            "projected": 137.7,
-            "win_probability": 0.52
+            "projected": 152.31,
+            "win_probability": 0.56
           }
         ]
       },
@@ -2661,8 +2661,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
             "points": 0,
-            "projected": 137.49,
-            "win_probability": 0.76
+            "projected": 138.5,
+            "win_probability": 0.77
           },
           {
             "team_key": "470.l.936120.t.4",
@@ -2673,8 +2673,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
             "points": 0,
-            "projected": 104.68,
-            "win_probability": 0.24
+            "projected": 104.12,
+            "win_probability": 0.22999999999999998
           }
         ]
       },
@@ -2695,8 +2695,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 0,
-            "projected": 142.93,
-            "win_probability": 0.5
+            "projected": 148.07,
+            "win_probability": 0.52
           },
           {
             "team_key": "470.l.936120.t.7",
@@ -2707,8 +2707,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 0,
-            "projected": 143.14,
-            "win_probability": 0.5
+            "projected": 145.01,
+            "win_probability": 0.48
           }
         ]
       },
@@ -2729,8 +2729,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
             "points": 0,
-            "projected": 130.44,
-            "win_probability": 0.71
+            "projected": 131.83,
+            "win_probability": 0.69
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -2741,8 +2741,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 0,
-            "projected": 105.68,
-            "win_probability": 0.29000000000000004
+            "projected": 108.54,
+            "win_probability": 0.31000000000000005
           }
         ]
       },
@@ -2763,8 +2763,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
             "points": 0,
-            "projected": 145.86,
-            "win_probability": 0.64
+            "projected": 149.25,
+            "win_probability": 0.58
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -2775,14 +2775,123 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 0,
-            "projected": 126.14,
-            "win_probability": 0.36
+            "projected": 137.54,
+            "win_probability": 0.42000000000000004
           }
         ]
       }
     ]
   },
   "transactions": [
+    {
+      "id": 420,
+      "type": "add",
+      "status": "successful",
+      "timestamp": 1798041160,
+      "date": "2026-12-23T15:52:40.000Z",
+      "players": [
+        {
+          "name": "Lions",
+          "team": "Det",
+          "pos": "DEF",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.1"
+        }
+      ]
+    },
+    {
+      "id": 419,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1798041098,
+      "date": "2026-12-23T15:51:38.000Z",
+      "players": [
+        {
+          "name": "Chiefs",
+          "team": "KC",
+          "pos": "DEF",
+          "action": "drop",
+          "from": "470.l.936120.t.1",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 418,
+      "type": "add/drop",
+      "status": "successful",
+      "timestamp": 1798021569,
+      "date": "2026-12-23T10:26:09.000Z",
+      "players": [
+        {
+          "name": "Saints",
+          "team": "NO",
+          "pos": "DEF",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.6"
+        },
+        {
+          "name": "Devaughn Vele",
+          "team": "NO",
+          "pos": "WR",
+          "action": "drop",
+          "from": "470.l.936120.t.6",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 416,
+      "type": "add/drop",
+      "status": "successful",
+      "timestamp": 1798016988,
+      "date": "2026-12-23T09:09:48.000Z",
+      "players": [
+        {
+          "name": "Matt Gay",
+          "team": "LV",
+          "pos": "K",
+          "action": "add",
+          "from": "waivers",
+          "to": "470.l.936120.t.10"
+        },
+        {
+          "name": "Jason Myers",
+          "team": "Sea",
+          "pos": "K",
+          "action": "drop",
+          "from": "470.l.936120.t.10",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 415,
+      "type": "add/drop",
+      "status": "successful",
+      "timestamp": 1798016988,
+      "date": "2026-12-23T09:09:48.000Z",
+      "players": [
+        {
+          "name": "Texans",
+          "team": "Hou",
+          "pos": "DEF",
+          "action": "add",
+          "from": "waivers",
+          "to": "470.l.936120.t.9"
+        },
+        {
+          "name": "Bears",
+          "team": "Chi",
+          "pos": "DEF",
+          "action": "drop",
+          "from": "470.l.936120.t.9",
+          "to": "waivers"
+        }
+      ]
+    },
     {
       "id": 414,
       "type": "drop",
@@ -10975,8 +11084,8 @@
         "slot": "DEF"
       },
       {
-        "name": "Bears",
-        "team": "Chi",
+        "name": "Texans",
+        "team": "Hou",
         "pos": "DEF",
         "slot": "BN"
       }
@@ -11025,10 +11134,16 @@
         "slot": "TE"
       },
       {
+        "name": "DeVonta Smith",
+        "team": "Phi",
+        "pos": "WR",
+        "slot": "W/R/T"
+      },
+      {
         "name": "Bijan Robinson",
         "team": "Atl",
         "pos": "RB",
-        "slot": "W/R/T"
+        "slot": "BN"
       },
       {
         "name": "Zach Charbonnet",
@@ -11043,21 +11158,9 @@
         "slot": "BN"
       },
       {
-        "name": "DeVonta Smith",
-        "team": "Phi",
-        "pos": "WR",
-        "slot": "BN"
-      },
-      {
         "name": "Breece Hall",
         "team": "NYJ",
         "pos": "RB",
-        "slot": "BN"
-      },
-      {
-        "name": "Devaughn Vele",
-        "team": "NO",
-        "pos": "WR",
         "slot": "BN"
       },
       {
@@ -11077,6 +11180,12 @@
         "team": "Buf",
         "pos": "K",
         "slot": "K"
+      },
+      {
+        "name": "Saints",
+        "team": "NO",
+        "pos": "DEF",
+        "slot": "DEF"
       }
     ],
     "470.l.936120.t.7": [
@@ -11385,16 +11494,16 @@
         "slot": "K"
       },
       {
-        "name": "Chiefs",
-        "team": "KC",
+        "name": "Lions",
+        "team": "Det",
         "pos": "DEF",
         "slot": "DEF"
       }
     ],
     "470.l.936120.t.10": [
       {
-        "name": "Bryce Young",
-        "team": "Car",
+        "name": "Trevor Lawrence",
+        "team": "Jax",
         "pos": "QB",
         "slot": "QB"
       },
@@ -11423,8 +11532,8 @@
         "slot": "WR"
       },
       {
-        "name": "Deebo Samuel Sr.",
-        "team": "SF",
+        "name": "Denzel Boston",
+        "team": "Cle",
         "pos": "WR",
         "slot": "WR"
       },
@@ -11435,21 +11544,33 @@
         "slot": "TE"
       },
       {
+        "name": "Samaje Perine",
+        "team": "Cin",
+        "pos": "RB",
+        "slot": "W/R/T"
+      },
+      {
+        "name": "Deebo Samuel Sr.",
+        "team": "SF",
+        "pos": "WR",
+        "slot": "BN"
+      },
+      {
         "name": "Travis Kelce",
         "team": "KC",
         "pos": "TE",
-        "slot": "W/R/T"
+        "slot": "BN"
+      },
+      {
+        "name": "Bryce Young",
+        "team": "Car",
+        "pos": "QB",
+        "slot": "BN"
       },
       {
         "name": "Jeremiyah Love",
         "team": "Ari",
         "pos": "RB",
-        "slot": "BN"
-      },
-      {
-        "name": "Trevor Lawrence",
-        "team": "Jax",
-        "pos": "QB",
         "slot": "BN"
       },
       {
@@ -11459,21 +11580,9 @@
         "slot": "BN"
       },
       {
-        "name": "Samaje Perine",
-        "team": "Cin",
-        "pos": "RB",
-        "slot": "BN"
-      },
-      {
         "name": "Jonathon Brooks",
         "team": "Car",
         "pos": "RB",
-        "slot": "BN"
-      },
-      {
-        "name": "Denzel Boston",
-        "team": "Cle",
-        "pos": "WR",
         "slot": "BN"
       },
       {
@@ -11489,8 +11598,8 @@
         "slot": "IR"
       },
       {
-        "name": "Jason Myers",
-        "team": "Sea",
+        "name": "Matt Gay",
+        "team": "LV",
         "pos": "K",
         "slot": "K"
       },
