@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-26T22:57:44.835Z",
+  "updated": "2026-12-26T23:12:27.044Z",
   "league": {
     "id": "936120",
     "key": "470.l.936120",
@@ -2980,7 +2980,7 @@
               "John"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
-            "points": 44.6,
+            "points": 44.5,
             "projected": 137.07,
             "win_probability": 0.79
           },
