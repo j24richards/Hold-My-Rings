@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-28T02:03:10.062Z",
+  "updated": "2026-12-28T02:11:14.729Z",
   "league": {
     "id": "936120",
     "key": "470.l.936120",
@@ -2946,7 +2946,7 @@
               "Jimmie Legs"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
-            "points": 129.7,
+            "points": 129.1,
             "projected": 148.49,
             "win_probability": 0.78
           },
@@ -2982,7 +2982,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
             "points": 73.5,
             "projected": 137.84,
-            "win_probability": 0.42000000000000004
+            "win_probability": 0.41000000000000003
           },
           {
             "team_key": "470.l.936120.t.4",
@@ -2994,7 +2994,7 @@
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
             "points": 91.02,
             "projected": 108.58,
-            "win_probability": 0.58
+            "win_probability": 0.59
           }
         ]
       },
@@ -3048,9 +3048,9 @@
               "Christopher Harris"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
-            "points": 92.5,
+            "points": 93.9,
             "projected": 134.85,
-            "win_probability": 0.45999999999999996
+            "win_probability": 0.48
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -3062,7 +3062,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 132.58,
             "projected": 119.55,
-            "win_probability": 0.54
+            "win_probability": 0.52
           }
         ]
       },
@@ -3094,7 +3094,7 @@
               "Joe Tardif"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
-            "points": 149.44,
+            "points": 149.6,
             "projected": 147.17,
             "win_probability": 0.99
           }
