@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-28T02:53:10.190Z",
+  "updated": "2026-12-28T03:01:16.733Z",
   "league": {
     "id": "936120",
     "key": "470.l.936120",
@@ -2947,7 +2947,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 130.5,
-            "projected": 148.49,
+            "projected": 148.47,
             "win_probability": 0.75
           },
           {
@@ -2980,9 +2980,9 @@
               "John"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
-            "points": 78.5,
-            "projected": 137.84,
-            "win_probability": 0.42000000000000004
+            "points": 88.3,
+            "projected": 137.83,
+            "win_probability": 0.6
           },
           {
             "team_key": "470.l.936120.t.4",
@@ -2993,8 +2993,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
             "points": 91.02,
-            "projected": 108.58,
-            "win_probability": 0.58
+            "projected": 108.59,
+            "win_probability": 0.4
           }
         ]
       },
@@ -3015,8 +3015,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png",
             "points": 123.2,
-            "projected": 147.78,
-            "win_probability": 0.30000000000000004
+            "projected": 147.81,
+            "win_probability": 0.31000000000000005
           },
           {
             "team_key": "470.l.936120.t.7",
@@ -3027,8 +3027,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9dbcc7c3b7598fc4a6497c94e9000b691ed32af236dc3bad62bca25a7d3c2a9f.png",
             "points": 139,
-            "projected": 144.03,
-            "win_probability": 0.7
+            "projected": 144.04,
+            "win_probability": 0.69
           }
         ]
       },
@@ -3049,7 +3049,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
             "points": 93.9,
-            "projected": 134.85,
+            "projected": 134.89,
             "win_probability": 0.41000000000000003
           },
           {
@@ -3094,7 +3094,7 @@
               "Joe Tardif"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
-            "points": 150.28,
+            "points": 151.4,
             "projected": 147.17,
             "win_probability": 0.99
           }
