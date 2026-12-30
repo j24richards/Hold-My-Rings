@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2026-12-29T22:27:02.303Z",
+  "updated": "2026-12-30T23:32:36.007Z",
   "league": {
     "id": "936120",
     "key": "470.l.936120",
@@ -3119,8 +3119,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 0,
-            "projected": 142.16,
-            "win_probability": 0.55
+            "projected": 143.68,
+            "win_probability": 0.64
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -3131,8 +3131,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 0,
-            "projected": 135.87,
-            "win_probability": 0.44999999999999996
+            "projected": 123.91,
+            "win_probability": 0.36
           }
         ]
       },
@@ -3153,8 +3153,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
             "points": 0,
-            "projected": 127.48,
-            "win_probability": 0.58
+            "projected": 126.21,
+            "win_probability": 0.56
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -3165,8 +3165,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 0,
-            "projected": 118.2,
-            "win_probability": 0.42000000000000004
+            "projected": 118.98,
+            "win_probability": 0.43999999999999995
           }
         ]
       },
@@ -3187,8 +3187,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
             "points": 0,
-            "projected": 110.5,
-            "win_probability": 0.35
+            "projected": 103.25,
+            "win_probability": 0.29000000000000004
           },
           {
             "team_key": "470.l.936120.t.5",
@@ -3199,8 +3199,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
             "points": 0,
-            "projected": 127.72,
-            "win_probability": 0.65
+            "projected": 128.12,
+            "win_probability": 0.71
           }
         ]
       },
@@ -3221,7 +3221,7 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
             "points": 0,
-            "projected": 144.62,
+            "projected": 144.85,
             "win_probability": 0.42999999999999994
           },
           {
@@ -3233,7 +3233,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
             "points": 0,
-            "projected": 155.21,
+            "projected": 156.07,
             "win_probability": 0.5700000000000001
           }
         ]
@@ -3241,6 +3241,107 @@
     ]
   },
   "transactions": [
+    {
+      "id": 436,
+      "type": "add/drop",
+      "status": "successful",
+      "timestamp": 1798639082,
+      "date": "2026-12-30T13:58:02.000Z",
+      "players": [
+        {
+          "name": "Raiders",
+          "team": "LV",
+          "pos": "DEF",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.1"
+        },
+        {
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DEF",
+          "action": "drop",
+          "from": "470.l.936120.t.1",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 435,
+      "type": "add/drop",
+      "status": "successful",
+      "timestamp": 1798621174,
+      "date": "2026-12-30T08:59:34.000Z",
+      "players": [
+        {
+          "name": "Saquon Barkley",
+          "team": "Phi",
+          "pos": "RB",
+          "action": "add",
+          "from": "waivers",
+          "to": "470.l.936120.t.4"
+        },
+        {
+          "name": "Malachi Fields",
+          "team": "NYG",
+          "pos": "WR",
+          "action": "drop",
+          "from": "470.l.936120.t.4",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 434,
+      "type": "add",
+      "status": "successful",
+      "timestamp": 1798621174,
+      "date": "2026-12-30T08:59:34.000Z",
+      "players": [
+        {
+          "name": "Tre Tucker",
+          "team": "LV",
+          "pos": "WR",
+          "action": "add",
+          "from": "waivers",
+          "to": "470.l.936120.t.10"
+        }
+      ]
+    },
+    {
+      "id": 433,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1798610111,
+      "date": "2026-12-30T05:55:11.000Z",
+      "players": [
+        {
+          "name": "Matt Gay",
+          "team": "LV",
+          "pos": "K",
+          "action": "drop",
+          "from": "470.l.936120.t.10",
+          "to": "waivers"
+        }
+      ]
+    },
+    {
+      "id": 432,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1798610106,
+      "date": "2026-12-30T05:55:06.000Z",
+      "players": [
+        {
+          "name": "Packers",
+          "team": "GB",
+          "pos": "DEF",
+          "action": "drop",
+          "from": "470.l.936120.t.10",
+          "to": "waivers"
+        }
+      ]
+    },
     {
       "id": 431,
       "type": "add/drop",
@@ -12187,8 +12288,8 @@
         "slot": "K"
       },
       {
-        "name": "Chargers",
-        "team": "LAC",
+        "name": "Raiders",
+        "team": "LV",
         "pos": "DEF",
         "slot": "DEF"
       }
@@ -12225,8 +12326,8 @@
         "slot": "WR"
       },
       {
-        "name": "Elic Ayomanor",
-        "team": "Ten",
+        "name": "Tre Tucker",
+        "team": "LV",
         "pos": "WR",
         "slot": "WR"
       },
@@ -12241,6 +12342,12 @@
         "team": "Ari",
         "pos": "RB",
         "slot": "W/R/T"
+      },
+      {
+        "name": "Elic Ayomanor",
+        "team": "Ten",
+        "pos": "WR",
+        "slot": "BN"
       },
       {
         "name": "Samaje Perine",
@@ -12282,25 +12389,13 @@
         "name": "Mike Evans",
         "team": "SF",
         "pos": "WR",
-        "slot": "IR"
+        "slot": "BN"
       },
       {
         "name": "Puka Nacua",
         "team": "LAR",
         "pos": "WR",
         "slot": "IR"
-      },
-      {
-        "name": "Matt Gay",
-        "team": "LV",
-        "pos": "K",
-        "slot": "K"
-      },
-      {
-        "name": "Packers",
-        "team": "GB",
-        "pos": "DEF",
-        "slot": "DEF"
       }
     ],
     "470.l.936120.t.2": [
@@ -12635,12 +12730,6 @@
         "slot": "WR"
       },
       {
-        "name": "Malachi Fields",
-        "team": "NYG",
-        "pos": "WR",
-        "slot": "WR"
-      },
-      {
         "name": "T.J. Hockenson",
         "team": "Min",
         "pos": "TE",
@@ -12674,6 +12763,12 @@
         "name": "Malik Washington",
         "team": "Mia",
         "pos": "WR",
+        "slot": "BN"
+      },
+      {
+        "name": "Saquon Barkley",
+        "team": "Phi",
+        "pos": "RB",
         "slot": "BN"
       },
       {
