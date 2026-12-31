@@ -15506,8 +15506,26 @@ fetchWeeklyMatchups();
     if (nrm(a) && nrm(a) === nrm(b)) return true;
     return x.some(function (p) { return y.indexOf(p) >= 0; });
   }
+  // This season's managers: the site's 2026 manager names, matched to the
+  // person with past seasons when the name is the same (or one half of a
+  // shared name). A new manager gets a page from his first season.
+  function curOwners() {
+    var D = siteData() || {}, out = {}, extra = [];
+    if (!CUR || !CUR.standings) return { byTeam: out, extra: extra };
+    var people = peopleSorted();
+    CUR.standings.forEach(function (yt) {
+      var hit = matchName(D.teams2026, yt.name) || (window.SiteTeams ? matchName(D.teams2026, window.SiteTeams.match(yt.name)) : null);
+      var nm = hit && hit.manager ? String(hit.manager).trim() : "";
+      if (!nm) return;
+      var same = people.filter(function (pp) { return sameMgr(pp.name, nm); })[0];
+      var id = same ? same.id : "c:" + nrm(nm);
+      if (!same && !extra.some(function (e) { return e.id === id; })) extra.push({ id: id, name: nm });
+      out[yt.team_id] = id;
+    });
+    return { byTeam: out, extra: extra };
+  }
   function mgrSeasons(pid) {
-    var D = siteData() || {}, nm = pname(pid), rows = {};
+    var D = siteData() || {}, nm = mgrName(pid), rows = {};
     function row(y) { return rows[y] = rows[y] || { y: y, team: "", place: null, of: null, w: 0, l: 0, t: 0, pf: 0, n: 0, pw: 0, pl: 0, cur: false }; }
     P.seasons.forEach(function (s) {
       var tm = P.teamIn[s.season] || {};
@@ -15528,7 +15546,7 @@ fetchWeeklyMatchups();
     });
     // This season so far (Yahoo standings; added to the saved history after it ends).
     if (CUR && CUR.standings && CUR.league) CUR.standings.forEach(function (yt) {
-      if (P.myName(yt.team_id) !== pid) return;
+      if (curOwners().byTeam[yt.team_id] !== pid) return;
       var y = Number(CUR.league.season), r = row(y);
       if (r.n) return;
       r.team = yt.name; r.w = yt.wins || 0; r.l = yt.losses || 0; r.t = yt.ties || 0; r.pf = yt.points_for || 0; r.n = r.w + r.l + r.t; r.cur = !CUR.league.is_finished; r.yrank = yt.rank;
@@ -15536,8 +15554,9 @@ fetchWeeklyMatchups();
     return Object.keys(rows).map(function (k) { return rows[k]; }).sort(function (a, b) { return b.y - a.y; });
   }
   function ordinal(n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
+  function mgrName(pid) { if (P.people[pid]) return pname(pid); var e = curOwners().extra.filter(function (x) { return x.id === pid; })[0]; return e ? e.name : "?"; }
   function mgrKeepers(pid) {
-    var D = siteData() || {}, nm = pname(pid), out = [];
+    var D = siteData() || {}, nm = mgrName(pid), out = [];
     (D.keeperSelections || []).forEach(function (k) {
       var who = k.manager;
       if (!who) { var t = matchName(D.teams2026, k.team); who = t && t.manager; }
@@ -15549,8 +15568,15 @@ fetchWeeklyMatchups();
     var el = $(SEC.managers); if (!el) return;
     if (!H) { el.innerHTML = emptyState(); return; }
     build();
-    var list = peopleSorted(); if (!list.length) { el.innerHTML = '<p class="lh-empty">No managers found in the saved seasons.</p>'; return; }
-    if (!sel.mgr || !P.people[sel.mgr]) sel.mgr = myPid() || list[0].id;
+    var co = curOwners(), list = peopleSorted().map(function (pp) { return { id: pp.id, name: pp.name }; }).concat(co.extra)
+      .sort(function (a, b) { var ua = a.id.charAt(0) === "u", ub = b.id.charAt(0) === "u"; return ua !== ub ? (ua ? 1 : -1) : a.name.localeCompare(b.name); });
+    if (!list.length) { el.innerHTML = '<p class="lh-empty">No managers found in the saved seasons.</p>'; return; }
+    function known(id) { return list.some(function (x) { return x.id === id; }); }
+    if (!sel.mgr || !known(sel.mgr)) {
+      var mine = null;
+      try { var k = window.YH_myTeam && window.YH_myTeam(), tid = Number((/\.t\.(\d+)$/.exec(String(k || "")) || [])[1]); mine = tid ? co.byTeam[tid] : null; } catch (e) {}
+      sel.mgr = (mine && known(mine)) ? mine : (myPid() || list[0].id);
+    }
     var me = sel.mgr, rows = mgrSeasons(me);
     var done = rows.filter(function (r) { return !r.cur; });
     var tot = { w: 0, l: 0, t: 0, pf: 0, n: 0, pw: 0, pl: 0 };
@@ -15558,7 +15584,9 @@ fetchWeeklyMatchups();
     var titles = done.filter(function (r) { return r.place === 1; }).map(function (r) { return r.y; });
     var top3 = done.filter(function (r) { return r.place && r.place <= 3; }).length;
     var best = done.filter(function (r) { return r.place; }).sort(function (a, b) { return a.place - b.place || b.y - a.y; })[0];
-    var html = '<div class="lh-controls">' + personSelect("lh-mgr-me", me, "Manager") + "</div>";
+    var html = '<div class="lh-controls"><label class="lh-field"><span>Manager</span><select id="lh-mgr-me">' + list.map(function (x) {
+      return '<option value="' + esc(x.id) + '"' + (x.id === me ? " selected" : "") + ">" + esc(x.name) + "</option>";
+    }).join("") + "</select></label></div>";
     html += '<div class="lh-stats">' +
       "<div><span>Titles</span><b>" + titles.length + "</b><small>" + (titles.length ? esc(titles.slice().sort().join(", ")) : "none yet") + "</small></div>" +
       "<div><span>Top-3 finishes</span><b>" + top3 + "</b><small>" + (best ? "best: " + ordinal(best.place) + " (" + best.y + ")" : "&nbsp;") + "</small></div>" +
@@ -15592,7 +15620,7 @@ fetchWeeklyMatchups();
         "<div><span>Played most</span><b>" + esc(pname(most.k)) + "</b><small>" + rec(most.w, most.l, most.t) + " in " + most.n + " games</small></div>" +
         (bestVs ? "<div><span>Best against</span><b>" + esc(pname(bestVs.k)) + "</b><small>" + rec(bestVs.w, bestVs.l, bestVs.t) + "</small></div>" : "") +
         (worstVs ? "<div><span>Toughest</span><b>" + esc(pname(worstVs.k)) + "</b><small>" + rec(worstVs.w, worstVs.l, worstVs.t) + "</small></div>" : "") + "</div>" +
-        '<p class="lh-note"><button type="button" class="lh-link" data-lh-mgr-riv="' + esc(me) + '">Every head-to-head record for ' + esc(pname(me)) + " &rarr;</button></p>";
+        '<p class="lh-note"><button type="button" class="lh-link" data-lh-mgr-riv="' + esc(me) + '">Every head-to-head record for ' + esc(mgrName(me)) + " &rarr;</button></p>";
     }
     // Draft picks
     var graded = P.picks.filter(function (d) { return d.pid === me && d.val != null; });
