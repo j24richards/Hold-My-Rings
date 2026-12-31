@@ -9084,8 +9084,26 @@ function tradeAnalyzerTalent(data, entry) {
   const C = DRAFT_GRADE_SMOOTHING;
   return Math.log(MOCK_DRAFT_POOL.length + C) - Math.log(tradeAnalyzerEffRank(data, entry) + C);
 }
+// Draft picks (Hold My Rings allows pick trades before the draft). A pick is
+// worth the player you'd expect to get with it: the overall pick number for
+// a middle-of-the-round slot, pushed down for the players kept before the
+// draft (2 per team, mostly from the top of the pool), on the same talent
+// curve as players, trimmed by TRADE_PICK_DISCOUNT because a pick is a
+// guess, not a known player -- and by TRADE_PICK_ROUND_DECAY more for each
+// round after the first, since later picks hit less often. That keeps a
+// 1st for a 2nd + 3rd close to even instead of a landslide for the two picks.
+const TRADE_PICK_ROUNDS = 16, TRADE_PICK_KEEPERS_PER_TEAM = 2, TRADE_PICK_DISCOUNT = 0.85, TRADE_PICK_ROUND_DECAY = 0.85;
+function tradeAnalyzerPickRank(data, entry) {
+  const teams = (data.teams2026 || data.teams || []).length || 10;
+  const overall = (entry.pick.round - 1) * teams + (teams + 1) / 2;
+  const kept = TRADE_PICK_KEEPERS_PER_TEAM * teams;
+  return overall + kept * Math.min(1, overall / 100);
+}
 function tradeAnalyzerPlayerValue(data, entry) {
   const C = DRAFT_GRADE_SMOOTHING;
+  if (entry && entry.pos === "PICK" && entry.pick) {
+    return TRADE_PICK_DISCOUNT * Math.pow(TRADE_PICK_ROUND_DECAY, entry.pick.round - 1) * Math.max(0, Math.log(MOCK_DRAFT_POOL.length + C) - Math.log(tradeAnalyzerPickRank(data, entry) + C));
+  }
   const rank = tradeAnalyzerEffRank(data, entry);
   const surplus = Math.log(tradeAnalyzerKeeperMid(data, entry) + C) - Math.log(rank + C);
   let value = Math.max(0, tradeAnalyzerTalent(data, entry) + TRADE_KEEPER_WEIGHT * surplus);
@@ -9323,20 +9341,28 @@ function renderTradeAnalyzer(data) {
   if (keepA && teams.some(t => t.team === keepA)) teamSelA.value = keepA;
   if (keepB && teams.some(t => t.team === keepB)) teamSelB.value = keepB;
 
+  // Next draft's picks (rounds 1-16) can be traded too. The site doesn't
+  // track next year's traded picks yet, so each team is shown its own.
+  const pickYear = (() => { const d = new Date(); return d.getMonth() >= 9 ? d.getFullYear() + 1 : d.getFullYear(); })();
+  function picksFor(teamName) {
+    const out = [];
+    for (let r = 1; r <= TRADE_PICK_ROUNDS; r++) out.push({ player: pickYear + " Round " + r + " pick", pos: "PICK", keeperCost: null, pick: { round: r, year: pickYear, team: teamName } });
+    return out;
+  }
   function rosterFor(teamName) {
     const t = teams.find(x => x.team === teamName);
-    return (t && t.roster) || [];
+    return ((t && t.roster) || []).concat(t ? picksFor(teamName) : []);
   }
 
   function renderRoster(container, teamName) {
     const roster = rosterFor(teamName).slice().sort((a, b) => (a.keeperCost != null ? a.keeperCost : 99) - (b.keeperCost != null ? b.keeperCost : 99));
     container.innerHTML = roster.map((p, i) => {
-      const costLabel = p.keeperCost != null ? "Round " + p.keeperCost + " to keep" : "Not keeper-eligible";
+      const costLabel = p.pos === "PICK" ? "Draft pick (valued as a mid-round pick)" : p.keeperCost != null ? "Round " + p.keeperCost + " to keep" : "Not keeper-eligible";
       return "<label class=\"ta-player-row\" data-idx=\"" + i + "\">" +
         "<input type=\"checkbox\" data-idx=\"" + i + "\">" +
         "<span class=\"ta-player-info\">" +
         "<span class=\"ta-player-name\">" + p.player + "</span>" +
-        "<span class=\"ta-player-meta\">" + (p.pos || "") + " &middot; " + costLabel + "</span>" +
+        "<span class=\"ta-player-meta\">" + (p.pos === "PICK" ? "" : (p.pos || "") + " &middot; ") + costLabel + "</span>" +
         "</span>" +
         "</label>";
     }).join("") || "<p class=\"ta-empty-note\" style=\"padding:10px;\">No roster on file for this team.</p>";
@@ -9409,8 +9435,8 @@ function renderTradeAnalyzer(data) {
       note.textContent = "Pick two different teams first.";
       return;
     }
-    const rosterA = rosterFor(teamAName);
-    const rosterB = rosterFor(teamBName);
+    const rosterA = rosterFor(teamAName).filter(p => p.pos !== "PICK");
+    const rosterB = rosterFor(teamBName).filter(p => p.pos !== "PICK");
     if (!rosterA.length || !rosterB.length) {
       note.textContent = "One of these teams doesn't have a roster on file.";
       return;
