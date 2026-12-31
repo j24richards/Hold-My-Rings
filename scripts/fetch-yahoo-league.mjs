@@ -519,6 +519,29 @@ async function getFreeAgents(key) {
   return out;
 }
 
+// Every QB's season totals (owned or not): games, passing TDs, rushing TDs.
+// The mock draft uses last season's total TDs (Hold My Rings pays 6 points
+// for both). Yahoo stat ids: 0 games played, 5 passing TD, 10 rushing TD.
+async function getQbSeason(key) {
+  const out = [];
+  for (let start = 0; start < 75; start += 25) {
+    const data = await yahoo("league/" + key + "/players;position=QB;sort=PTS;sort_type=season;start=" + start + ";count=25/stats");
+    const players = findAll(data, "player").filter(Array.isArray);
+    if (DEBUG_RAW && start === 0 && players[0]) console.log("DEBUG QB season: " + JSON.stringify(players[0]).slice(0, 1500));
+    for (const p of players) {
+      const info = flatten(p[0]);
+      if (!info.name) continue;
+      const stats = {};
+      findAll(p, "stat").forEach(s => { if (s && s.stat_id != null) stats[String(s.stat_id)] = num(s.value); });
+      const passTd = stats["5"] || 0, rushTd = stats["10"] || 0;
+      out.push({ name: info.name, team: info.editorial_team_abbr || null, gp: stats["0"] == null ? null : stats["0"],
+                 passTd, rushTd, td: passTd + rushTd });
+    }
+    if (players.length < 25) break;
+  }
+  return out;
+}
+
 // ---------------------------------------------------------------------------
 
 function parseWeeks(spec) {
@@ -644,6 +667,25 @@ async function main() {
     console.log("Free agents: " + freeAgents.length + " players (" + freeAgents.filter(p => p.owned != null).length + " with ownership).");
   } catch (err) {
     console.log("WARNING: could not read free agents: " + String(err.message || err).slice(0, 200));
+  }
+
+  // Its own file per season (data/yahoo-qb-<season>.json), so next year's
+  // first runs never overwrite the full season the mock draft is using.
+  if (!LIVE && !DRY_RUN && league.season) try {
+    const qbs = await getQbSeason(key);
+    if (qbs.length >= 20) {
+      const qbFile = OUT_FILE.replace(/[^/\\]*$/, "yahoo-qb-" + league.season + ".json");
+      const doc = { attribution: "Fantasy data provided by Yahoo Fantasy", season: Number(league.season), week: league.current_week || null, qbs };
+      let same = false;
+      try { if (existsSync(qbFile)) same = JSON.stringify({ ...JSON.parse(readFileSync(qbFile, "utf8")), updated: null }) === JSON.stringify({ ...doc, updated: null }); } catch { same = false; }
+      if (!same) {
+        mkdirSync(dirname(qbFile), { recursive: true });
+        writeFileSync(qbFile, JSON.stringify({ ...doc, updated: new Date().toISOString() }) + "\n", "utf8");
+      }
+      console.log("QB season totals: " + qbs.length + " QBs" + (same ? " (unchanged)." : ", wrote " + qbFile + "."));
+    } else console.log("WARNING: only " + qbs.length + " QBs came back for season totals; left the file alone.");
+  } catch (err) {
+    console.log("WARNING: could not read QB season totals: " + String(err.message || err).slice(0, 200));
   }
 
   const result = {
