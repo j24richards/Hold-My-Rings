@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2027-01-01T02:00:38.726Z",
+  "updated": "2027-01-01T02:08:46.879Z",
   "league": {
     "id": "936120",
     "key": "470.l.936120",
@@ -3120,7 +3120,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 9.2,
             "projected": 145.43,
-            "win_probability": 0.66
+            "win_probability": 0.64
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -3132,7 +3132,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 0,
             "projected": 124.08,
-            "win_probability": 0.33999999999999997
+            "win_probability": 0.36
           }
         ]
       },
@@ -3152,9 +3152,9 @@
               "John"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
-            "points": 8.8,
+            "points": 10.6,
             "projected": 126.35,
-            "win_probability": 0.59
+            "win_probability": 0.63
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -3166,7 +3166,7 @@
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 9.76,
             "projected": 121.54,
-            "win_probability": 0.41000000000000003
+            "win_probability": 0.37
           }
         ]
       },
@@ -3232,7 +3232,7 @@
               "anyday"
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
-            "points": 13.3,
+            "points": 17.2,
             "projected": 135.43,
             "win_probability": 0.53
           }
