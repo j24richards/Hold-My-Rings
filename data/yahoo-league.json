@@ -1,6 +1,6 @@
 {
   "attribution": "Fantasy data provided by Yahoo Fantasy",
-  "updated": "2027-01-01T22:28:53.364Z",
+  "updated": "2027-01-02T17:25:56.859Z",
   "league": {
     "id": "936120",
     "key": "470.l.936120",
@@ -3119,8 +3119,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3ab8a50632a0cd64c62db828844f2adb90c4f0f71a8c79ef567baf66238b2bbc.png",
             "points": 26.8,
-            "projected": 145.65,
-            "win_probability": 0.73
+            "projected": 149.07,
+            "win_probability": 0.54
           },
           {
             "team_key": "470.l.936120.t.10",
@@ -3131,8 +3131,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/24677240473_d4b2bb03a2.jpg",
             "points": 0,
-            "projected": 110.77,
-            "win_probability": 0.27
+            "projected": 139.82,
+            "win_probability": 0.45999999999999996
           }
         ]
       },
@@ -3153,8 +3153,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36017961554_a6133e.jpg",
             "points": 24.7,
-            "projected": 126.28,
-            "win_probability": 0.4
+            "projected": 125.25,
+            "win_probability": 0.39
           },
           {
             "team_key": "470.l.936120.t.8",
@@ -3165,8 +3165,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/35978639133_e214fc.jpg",
             "points": 64.6,
-            "projected": 123.38,
-            "win_probability": 0.6
+            "projected": 123.43,
+            "win_probability": 0.61
           }
         ]
       },
@@ -3187,8 +3187,8 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9.png",
             "points": 0,
-            "projected": 104.36,
-            "win_probability": 0.28
+            "projected": 104.31,
+            "win_probability": 0.29000000000000004
           },
           {
             "team_key": "470.l.936120.t.5",
@@ -3199,8 +3199,8 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/32546629c7ffbbf26a236682ebbad111b5c11ac3d1d8d1c9ba6d6cae81cb87f1.jpg",
             "points": 0,
-            "projected": 131.79,
-            "win_probability": 0.72
+            "projected": 129.83,
+            "win_probability": 0.71
           }
         ]
       },
@@ -3221,7 +3221,7 @@
             ],
             "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_4.png",
             "points": 0,
-            "projected": 125.49,
+            "projected": 125.38,
             "win_probability": 0.17999999999999994
           },
           {
@@ -3233,7 +3233,7 @@
             ],
             "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/8cac1d604072b81a5eb666136ba3ab2d8db72606f9ddd90cc7028cded908f850.jpg",
             "points": 71.4,
-            "projected": 135.14,
+            "projected": 134.85,
             "win_probability": 0.8200000000000001
           }
         ]
@@ -3241,6 +3241,57 @@
     ]
   },
   "transactions": [
+    {
+      "id": 441,
+      "type": "add",
+      "status": "successful",
+      "timestamp": 1798844975,
+      "date": "2027-01-01T23:09:35.000Z",
+      "players": [
+        {
+          "name": "Matt Gay",
+          "team": "LV",
+          "pos": "K",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.10"
+        }
+      ]
+    },
+    {
+      "id": 440,
+      "type": "add",
+      "status": "successful",
+      "timestamp": 1798844960,
+      "date": "2027-01-01T23:09:20.000Z",
+      "players": [
+        {
+          "name": "Chiefs",
+          "team": "KC",
+          "pos": "DEF",
+          "action": "add",
+          "from": "freeagents",
+          "to": "470.l.936120.t.10"
+        }
+      ]
+    },
+    {
+      "id": 439,
+      "type": "drop",
+      "status": "successful",
+      "timestamp": 1798844910,
+      "date": "2027-01-01T23:08:30.000Z",
+      "players": [
+        {
+          "name": "Deebo Samuel Sr.",
+          "team": "SF",
+          "pos": "WR",
+          "action": "drop",
+          "from": "470.l.936120.t.10",
+          "to": "waivers"
+        }
+      ]
+    },
     {
       "id": 438,
       "type": "add",
@@ -12232,22 +12283,16 @@
         "slot": "QB"
       },
       {
-        "name": "Blake Corum",
-        "team": "LAR",
-        "pos": "RB",
-        "slot": "RB"
-      },
-      {
         "name": "Chase Brown",
         "team": "Cin",
         "pos": "RB",
         "slot": "RB"
       },
       {
-        "name": "Nico Collins",
-        "team": "Hou",
-        "pos": "WR",
-        "slot": "WR"
+        "name": "Blake Corum",
+        "team": "LAR",
+        "pos": "RB",
+        "slot": "RB"
       },
       {
         "name": "Tee Higgins",
@@ -12262,16 +12307,34 @@
         "slot": "WR"
       },
       {
+        "name": "Christian Watson",
+        "team": "GB",
+        "pos": "WR",
+        "slot": "WR"
+      },
+      {
         "name": "Isaiah Likely",
         "team": "NYG",
         "pos": "TE",
         "slot": "TE"
       },
       {
-        "name": "Christian Watson",
-        "team": "GB",
-        "pos": "WR",
+        "name": "Kaelon Black",
+        "team": "SF",
+        "pos": "RB",
         "slot": "W/R/T"
+      },
+      {
+        "name": "Emmett Johnson",
+        "team": "KC",
+        "pos": "RB",
+        "slot": "BN"
+      },
+      {
+        "name": "Nico Collins",
+        "team": "Hou",
+        "pos": "WR",
+        "slot": "BN"
       },
       {
         "name": "Bhayshul Tuten",
@@ -12295,18 +12358,6 @@
         "name": "Stefon Diggs",
         "team": "Was",
         "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Emmett Johnson",
-        "team": "KC",
-        "pos": "RB",
-        "slot": "BN"
-      },
-      {
-        "name": "Kaelon Black",
-        "team": "SF",
-        "pos": "RB",
         "slot": "BN"
       },
       {
@@ -12348,12 +12399,6 @@
         "slot": "RB"
       },
       {
-        "name": "DJ Moore",
-        "team": "Buf",
-        "pos": "WR",
-        "slot": "WR"
-      },
-      {
         "name": "Denzel Boston",
         "team": "Cle",
         "pos": "WR",
@@ -12362,6 +12407,12 @@
       {
         "name": "Tre Tucker",
         "team": "LV",
+        "pos": "WR",
+        "slot": "WR"
+      },
+      {
+        "name": "Ryan Flournoy",
+        "team": "Dal",
         "pos": "WR",
         "slot": "WR"
       },
@@ -12380,12 +12431,6 @@
       {
         "name": "Elic Ayomanor",
         "team": "Ten",
-        "pos": "WR",
-        "slot": "BN"
-      },
-      {
-        "name": "Deebo Samuel Sr.",
-        "team": "SF",
         "pos": "WR",
         "slot": "BN"
       },
@@ -12420,16 +12465,28 @@
         "slot": "BN"
       },
       {
-        "name": "Ryan Flournoy",
-        "team": "Dal",
+        "name": "DJ Moore",
+        "team": "Buf",
         "pos": "WR",
-        "slot": "BN"
+        "slot": "IR"
       },
       {
         "name": "Puka Nacua",
         "team": "LAR",
         "pos": "WR",
         "slot": "IR"
+      },
+      {
+        "name": "Matt Gay",
+        "team": "LV",
+        "pos": "K",
+        "slot": "K"
+      },
+      {
+        "name": "Chiefs",
+        "team": "KC",
+        "pos": "DEF",
+        "slot": "DEF"
       }
     ],
     "470.l.936120.t.2": [
